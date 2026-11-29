@@ -6,14 +6,16 @@
 	(paper "A4")
 	(lib_symbols)
 	(junction
+		(at 168.91 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55e26d13-6324-4488-a398-f8e0e8d05513")
+	)
+	(junction
 		(at 69.85 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4aec6d5-0739-4b80-b054-ecd115c46cac")
-	)
-	(no_connect
-		(at 176.53 106.68)
-		(uuid "489e2743-9948-454a-8f11-7cbd075f6680")
 	)
 	(bus
 		(pts
@@ -24,6 +26,16 @@
 			(type default)
 		)
 		(uuid "01780cbd-9f3f-4d85-92f2-e73986e65ca9")
+	)
+	(bus
+		(pts
+			(xy 168.91 17.78) (xy 223.52 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05180ade-0e5d-41e6-baef-1ec5624cb105")
 	)
 	(wire
 		(pts
@@ -65,16 +77,6 @@
 		)
 		(uuid "1e28318d-7c5f-4bf8-a2c3-bdf40ff4862c")
 	)
-	(wire
-		(pts
-			(xy 26.67 97.79) (xy 31.75 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fc4585b-4b34-4b80-a074-1d87008e577b")
-	)
 	(bus
 		(pts
 			(xy 69.85 39.37) (xy 69.85 54.61)
@@ -97,6 +99,16 @@
 	)
 	(bus
 		(pts
+			(xy 223.52 45.72) (xy 231.14 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e041228-1394-42d6-aa4e-b0f4b1c4ea81")
+	)
+	(bus
+		(pts
 			(xy 215.9 101.6) (xy 231.14 101.6)
 		)
 		(stroke
@@ -114,6 +126,16 @@
 			(type default)
 		)
 		(uuid "3e435786-1458-4eaa-8176-347094cfcc61")
+	)
+	(wire
+		(pts
+			(xy 162.56 55.88) (xy 176.53 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4138c6af-f77b-4d95-83c4-44153e75d518")
 	)
 	(bus
 		(pts
@@ -147,6 +169,16 @@
 	)
 	(bus
 		(pts
+			(xy 162.56 106.68) (xy 176.53 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "695c996e-d4ee-4a50-9030-66d5dff29838")
+	)
+	(bus
+		(pts
 			(xy 162.56 35.56) (xy 176.53 35.56)
 		)
 		(stroke
@@ -154,6 +186,16 @@
 			(type default)
 		)
 		(uuid "73adb4e2-d883-462e-b5d9-32f50f798019")
+	)
+	(bus
+		(pts
+			(xy 223.52 17.78) (xy 223.52 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88ac974e-ce2b-449e-b0c7-491b52fd2fbd")
 	)
 	(wire
 		(pts
@@ -174,6 +216,16 @@
 			(type default)
 		)
 		(uuid "93743219-60f6-46c9-b28e-1c522d2aabd8")
+	)
+	(wire
+		(pts
+			(xy 33.02 96.52) (xy 35.56 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96e68b3b-9787-4667-8294-45b85bfe8c64")
 	)
 	(bus
 		(pts
@@ -255,6 +307,16 @@
 		)
 		(uuid "c49c217c-3262-48c9-8616-b740864a933d")
 	)
+	(bus
+		(pts
+			(xy 168.91 45.72) (xy 168.91 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca2ec8ea-c1f6-4281-b95d-25a3754d0634")
+	)
 	(wire
 		(pts
 			(xy 85.09 49.53) (xy 85.09 62.23)
@@ -274,16 +336,6 @@
 			(type default)
 		)
 		(uuid "e7b8be6b-eb7b-431b-862a-c4e29d4fedcc")
-	)
-	(bus
-		(pts
-			(xy 215.9 45.72) (xy 231.14 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9e96016-2ae9-44f1-9a79-b8fc7fec449f")
 	)
 	(wire
 		(pts
@@ -307,7 +359,7 @@
 	)
 	(hierarchical_label "VIN_BRD"
 		(shape input)
-		(at 26.67 97.79 180)
+		(at 33.02 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -472,9 +524,9 @@
 				(justify left)
 			)
 		)
-		(pin "HDMI{HDMI}" input
+		(pin "HSTX{HDMI}" input
 			(at 231.14 45.72 180)
-			(uuid "adf7852d-f9f3-435e-8c89-41989f0489b4")
+			(uuid "3de08d21-0e5a-459c-a125-cfbc2f8c3447")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -558,16 +610,6 @@
 				(justify right)
 			)
 		)
-		(pin "HDMI{HDMI}" input
-			(at 215.9 45.72 0)
-			(uuid "dc379f11-408c-42e5-92bc-7bd6ade63b05")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "HSTX{HDMI}" input
 			(at 176.53 45.72 180)
 			(uuid "30225b42-51e4-4d3b-8e03-8364e9c5b0c0")
@@ -581,6 +623,16 @@
 		(pin "MCU_COMP{I2C}" input
 			(at 176.53 35.56 180)
 			(uuid "271f923b-e844-45ed-bf97-e24db7f5894d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LS_OE" input
+			(at 176.53 55.88 180)
+			(uuid "6882a8fd-50b7-4a65-954b-c1eb98b5c362")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -957,10 +1009,86 @@
 				(justify left)
 			)
 		)
+		(pin "LS_OE" input
+			(at 162.56 55.88 0)
+			(uuid "ee862153-25ae-41b4-8294-01c9dd5015cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STLINK{UART}" input
+			(at 162.56 106.68 0)
+			(uuid "59618a58-1d2b-41d6-9059-8e57b372695a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
 					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 93.98)
+		(size 19.05 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "abbb8bb8-5847-43ae-bd4b-06b4c487d6bc")
+		(property "Sheetname" "VRM"
+			(at 35.56 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VRM.kicad_sch"
+			(at 35.56 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VIN_BRD" input
+			(at 35.56 96.52 180)
+			(uuid "501bdcde-3582-4431-a1e0-354d731df0bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "4")
 				)
 			)
 		)
@@ -1139,62 +1267,6 @@
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
 					(page "15")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 31.75 93.726)
-		(size 21.59 19.05)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "d11003fd-75b1-40fc-bf7a-41d09e3fc385")
-		(property "Sheetname" "24V to 5V low current DC-DC power converter"
-			(at 31.75 93.0144 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "dcdc.kicad_sch"
-			(at 31.75 113.3606 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VIN_BRD" input
-			(at 31.75 97.79 180)
-			(uuid "adf28675-1d8a-4d38-ad1e-438db8af336f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "MMS3_hat_templates"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
-					(page "13")
 				)
 			)
 		)

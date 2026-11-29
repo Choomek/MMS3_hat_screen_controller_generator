@@ -5920,7 +5920,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 78.74) (xy 265.43 81.28)
+			(xy 265.43 77.47) (xy 265.43 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6117,6 +6117,16 @@
 			(type default)
 		)
 		(uuid "c13eb668-f77f-41b0-9d5c-0383df5eaffd")
+	)
+	(wire
+		(pts
+			(xy 266.7 81.28) (xy 265.43 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1ce2ac6-fd66-4cc6-9d3e-6d3017ea0790")
 	)
 	(wire
 		(pts
@@ -9698,7 +9708,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 265.43 78.74 0)
+		(at 265.43 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9709,7 +9719,7 @@
 		(fields_autoplaced yes)
 		(uuid "639b4d2b-c677-4484-ae75-723cc087da93")
 		(property "Reference" "#PWR01301"
-			(at 265.43 82.55 0)
+			(at 265.43 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9720,7 +9730,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 267.97 77.4699 0)
+			(at 267.97 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9731,7 +9741,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 78.74 0)
+			(at 265.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9742,7 +9752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 78.74 0)
+			(at 265.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9753,7 +9763,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 265.43 78.74 0)
+			(at 265.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11250,6 +11260,85 @@
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/d11003fd-75b1-40fc-bf7a-41d09e3fc385"
 					(reference "C1310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 266.7 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6633df9-712f-482d-8023-9a2027952806")
+		(property "Reference" "TP1306"
+			(at 271.78 80.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 271.78 82.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 266.7 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 266.7 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e16a051-557e-4f57-a1ac-4ec820bd8a50")
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/d11003fd-75b1-40fc-bf7a-41d09e3fc385"
+					(reference "TP1306")
 					(unit 1)
 				)
 			)

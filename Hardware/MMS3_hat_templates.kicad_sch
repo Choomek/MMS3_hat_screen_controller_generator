@@ -10994,7 +10994,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
+		(property "Value" "+5V"
 			(at 72.39 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)

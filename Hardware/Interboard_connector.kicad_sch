@@ -5983,7 +5983,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "97253fa9-2b34-4007-9286-d6d8c559d51d")
 		(property "Reference" "#PWR0216"
 			(at 125.73 60.96 0)
@@ -5997,14 +5996,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 125.7299 53.34 90)
+			(at 125.73 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -6619,7 +6618,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c7a5a942-e760-4d42-b462-b90f6ab382fb")
 		(property "Reference" "#PWR0217"
 			(at 128.27 60.96 0)
@@ -6633,14 +6631,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 128.2699 53.34 90)
+			(at 128.27 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""

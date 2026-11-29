@@ -8268,6 +8268,16 @@
 		)
 		(uuid "0d75212c-39ea-43c9-9f5b-82ca1b1fbd4d")
 	)
+	(label "BOOT.D-"
+		(at 137.16 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1167acc1-cd25-4fd3-bfe9-f4a1a1f4a430")
+	)
 	(label "SWD.~{RST}"
 		(at 58.42 87.63 0)
 		(effects
@@ -8398,6 +8408,16 @@
 		)
 		(uuid "b424a72a-c3ba-4a42-93df-0fa5e939a986")
 	)
+	(label "BOOT.D+"
+		(at 137.16 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b567e950-0ee4-4414-9c14-809c2ed9fb56")
+	)
 	(label "STLINK-BOOT0"
 		(at 67.31 64.77 0)
 		(effects
@@ -8428,16 +8448,6 @@
 		)
 		(uuid "c6ead053-b625-4899-9129-a513a5adfba5")
 	)
-	(label "BOOT.D+"
-		(at 137.16 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d1ba1724-738d-4092-ae6d-c4edb547bc58")
-	)
 	(label "STLINK-OSC_IN"
 		(at 66.04 69.85 0)
 		(effects
@@ -8447,16 +8457,6 @@
 			(justify left bottom)
 		)
 		(uuid "d25ba681-48c6-4133-9a96-07868abc3942")
-	)
-	(label "BOOT.D-"
-		(at 137.16 87.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d6c13434-f270-4028-89f0-5f309bbbdc7a")
 	)
 	(label "CLK"
 		(at 208.28 106.68 90)
