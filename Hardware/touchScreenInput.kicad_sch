@@ -1267,19 +1267,25 @@
 		)
 	)
 	(junction
-		(at 111.76 80.01)
+		(at 114.3 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2916d9d2-6f89-403f-8b60-2838003cb7ed")
+	)
+	(junction
+		(at 81.28 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4327b60a-872b-4155-b3e7-16ad8612fd31")
 	)
 	(junction
-		(at 118.11 80.01)
+		(at 87.63 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59fc6d19-ec4d-4a13-9430-21d2a0319a85")
 	)
 	(bus_entry
-		(at 116.84 90.17)
+		(at 86.36 90.17)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -1288,7 +1294,7 @@
 		(uuid "0f6f04b5-1666-4c3b-8278-9470c4f87c49")
 	)
 	(bus_entry
-		(at 116.84 87.63)
+		(at 86.36 87.63)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -1297,7 +1303,7 @@
 		(uuid "5a26d87c-5e41-4f37-9e86-aaae521b584c")
 	)
 	(bus_entry
-		(at 116.84 85.09)
+		(at 86.36 85.09)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -1327,7 +1333,7 @@
 	)
 	(bus
 		(pts
-			(xy 116.84 90.17) (xy 115.57 91.44)
+			(xy 86.36 90.17) (xy 85.09 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1337,7 +1343,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 80.01) (xy 118.11 80.01)
+			(xy 114.3 90.17) (xy 132.08 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3094c6bf-0fbc-4322-b4a9-131fcec34025")
+	)
+	(wire
+		(pts
+			(xy 81.28 80.01) (xy 87.63 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1347,7 +1363,7 @@
 	)
 	(bus
 		(pts
-			(xy 115.57 91.44) (xy 114.3 91.44)
+			(xy 85.09 91.44) (xy 83.82 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1357,7 +1373,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 80.01) (xy 132.08 80.01)
+			(xy 87.63 80.01) (xy 132.08 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1367,7 +1383,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 78.74) (xy 111.76 80.01)
+			(xy 81.28 78.74) (xy 81.28 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1397,7 +1413,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 90.17) (xy 132.08 90.17)
+			(xy 100.33 90.17) (xy 114.3 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1427,7 +1443,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 77.47) (xy 118.11 80.01)
+			(xy 87.63 77.47) (xy 87.63 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1437,7 +1453,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 82.55) (xy 132.08 82.55)
+			(xy 88.9 82.55) (xy 132.08 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1445,9 +1461,29 @@
 		)
 		(uuid "a45637b1-7511-4028-a8d1-04a777418fcc")
 	)
+	(wire
+		(pts
+			(xy 114.3 67.31) (xy 114.3 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a56cb167-6f1b-4b4e-8d2f-8191e5c3b77b")
+	)
+	(wire
+		(pts
+			(xy 114.3 77.47) (xy 114.3 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb3cd58-a827-4d4f-a81f-a62df6ca6d37")
+	)
 	(bus
 		(pts
-			(xy 116.84 85.09) (xy 116.84 90.17)
+			(xy 86.36 85.09) (xy 86.36 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1457,7 +1493,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 87.63) (xy 132.08 87.63)
+			(xy 88.9 87.63) (xy 132.08 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1467,7 +1503,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 67.31) (xy 118.11 69.85)
+			(xy 87.63 67.31) (xy 87.63 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1477,7 +1513,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 85.09) (xy 132.08 85.09)
+			(xy 88.9 85.09) (xy 132.08 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1487,7 +1523,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 80.01) (xy 111.76 80.01)
+			(xy 77.47 80.01) (xy 81.28 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1496,7 +1532,7 @@
 		(uuid "d9508509-42eb-497c-86f2-1ef126a82b6a")
 	)
 	(label "TOUCH.MOSI"
-		(at 130.81 85.09 180)
+		(at 100.33 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1506,7 +1542,7 @@
 		(uuid "da80dc63-e811-4167-be90-f9f2e4d32424")
 	)
 	(label "TOUCH.SCK"
-		(at 130.81 82.55 180)
+		(at 100.33 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1516,7 +1552,7 @@
 		(uuid "efc9c480-06b7-4d13-8767-dcbab08746d4")
 	)
 	(label "TOUCH.MISO"
-		(at 130.81 87.63 180)
+		(at 100.33 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1527,7 +1563,7 @@
 	)
 	(hierarchical_label "TOUCH_CS"
 		(shape input)
-		(at 107.95 80.01 180)
+		(at 77.47 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1538,7 +1574,7 @@
 	)
 	(hierarchical_label "TOUCH{SPI}"
 		(shape input)
-		(at 114.3 91.44 180)
+		(at 83.82 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1549,7 +1585,7 @@
 	)
 	(hierarchical_label "TOUCH_IRQ"
 		(shape input)
-		(at 130.81 90.17 180)
+		(at 100.33 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1560,7 +1596,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 118.11 67.31 0)
+		(at 87.63 67.31 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1572,7 +1608,7 @@
 		(fields_autoplaced yes)
 		(uuid "0bbb1edb-c72a-49ad-91e6-d0947b04d4ac")
 		(property "Reference" "#PWR01704"
-			(at 118.11 71.12 0)
+			(at 87.63 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1583,7 +1619,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 118.11 62.23 0)
+			(at 87.63 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1593,7 +1629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 67.31 0)
+			(at 87.63 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1604,7 +1640,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 67.31 0)
+			(at 87.63 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1615,7 +1651,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 118.11 67.31 0)
+			(at 87.63 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1796,7 +1832,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 118.11 73.66 0)
+		(at 87.63 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1806,7 +1842,7 @@
 		(dnp no)
 		(uuid "518483b7-e804-439f-9b7e-7b5bc2b6d2bb")
 		(property "Reference" "R1701"
-			(at 110.236 70.866 0)
+			(at 79.756 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1817,7 +1853,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 118.11 73.66 90)
+			(at 87.63 73.66 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -1827,7 +1863,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 116.332 73.66 90)
+			(at 85.852 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1838,7 +1874,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1849,7 +1885,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1860,7 +1896,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1871,7 +1907,7 @@
 			)
 		)
 		(property "Stock" "51181774"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1882,7 +1918,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1893,7 +1929,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1904,7 +1940,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1915,7 +1951,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1926,7 +1962,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1937,7 +1973,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1948,7 +1984,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1959,7 +1995,7 @@
 			)
 		)
 		(property "Part" "0603WAF1002T5E"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1970,7 +2006,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1981,7 +2017,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1992,7 +2028,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2003,7 +2039,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2014,7 +2050,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2025,7 +2061,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2036,7 +2072,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 118.11 73.66 0)
+			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2056,6 +2092,352 @@
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/8aa30a76-c76e-409e-ad10-5dab99fc63ad"
 					(reference "R1701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 114.3 67.31 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f094007-4be9-4b50-9adb-ff7308016274")
+		(property "Reference" "#PWR01705"
+			(at 114.3 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 114.3 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 114.3 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de5b8d57-62b8-48a2-8a19-4842b7d17c65")
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/8aa30a76-c76e-409e-ad10-5dab99fc63ad"
+					(reference "#PWR01705")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
+		(at 114.3 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d88a0c8-e39b-4452-b451-21112757ae17")
+		(property "Reference" "R1702"
+			(at 106.426 70.866 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 114.3 73.66 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0603"
+			(at 112.522 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "51181774"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.004USD"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "0603WAF1002T5E"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "100mW"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "Thick Film Resistors"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Overload Voltage (Max)" "75V"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature Range" "-55°C~+155°C"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b3a6c0f7-0d82-4281-a761-c7ee7a93d90c")
+		)
+		(pin "1"
+			(uuid "c4e1e66c-972d-432f-ba52-08e371b7fdcb")
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/8aa30a76-c76e-409e-ad10-5dab99fc63ad"
+					(reference "R1702")
 					(unit 1)
 				)
 			)
@@ -2242,7 +2624,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 111.76 78.74 0)
+		(at 81.28 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2252,7 +2634,7 @@
 		(dnp no)
 		(uuid "fc66f30b-c1ec-48c3-9f5d-cb09559680b7")
 		(property "Reference" "TP1701"
-			(at 102.616 73.406 0)
+			(at 72.136 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2263,7 +2645,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 100.838 75.692 0)
+			(at 70.358 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2274,7 +2656,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 116.84 78.74 0)
+			(at 86.36 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,7 +2667,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 78.74 0)
+			(at 86.36 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2296,7 +2678,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 111.76 78.74 0)
+			(at 81.28 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -187,16 +187,6 @@
 		)
 		(uuid "a4e077bf-43bc-4500-a1f5-0e844fbb2596")
 	)
-	(bus
-		(pts
-			(xy 101.6 35.56) (xy 106.68 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a828844c-f354-44c1-995b-8f96b6997f72")
-	)
 	(wire
 		(pts
 			(xy 158.75 139.7) (xy 149.86 139.7)
@@ -309,17 +299,6 @@
 			(justify right)
 		)
 		(uuid "aefbcc89-6fec-4ad2-afed-3efa58cd2f8f")
-	)
-	(hierarchical_label "Chainbus{UART}"
-		(shape bidirectional)
-		(at 101.6 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f58224df-cd69-4108-95b6-ee2f5c84c58a")
 	)
 	(sheet
 		(at 158.75 91.44)
@@ -908,16 +887,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "Chainbus{UART}" bidirectional
-			(at 106.68 35.56 180)
-			(uuid "eb829e5c-e64f-4537-ab26-7465db4c877d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "HMI{USB}" input

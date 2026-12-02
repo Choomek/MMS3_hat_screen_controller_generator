@@ -1834,6 +1834,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 38.1) (xy 33.02 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "189b0578-582b-4fa4-bf9d-fae0974b6af4")
+	)
+	(wire
+		(pts
 			(xy 74.93 72.39) (xy 74.93 88.9)
 		)
 		(stroke
@@ -2154,6 +2164,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 38.1) (xy 33.02 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7154e9d1-e2a8-48bc-8bfa-3fc7f61007d1")
+	)
+	(wire
+		(pts
 			(xy 143.51 57.15) (xy 143.51 59.69)
 		)
 		(stroke
@@ -2382,16 +2402,6 @@
 		)
 		(uuid "b490c0b2-90c8-47fa-bf82-5df1f6fdbff2")
 	)
-	(wire
-		(pts
-			(xy 57.15 57.15) (xy 57.15 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b629e105-59dc-470e-addc-ae52fc46049c")
-	)
 	(bus
 		(pts
 			(xy 62.23 91.44) (xy 64.77 91.44)
@@ -2541,6 +2551,16 @@
 			(type default)
 		)
 		(uuid "cf7e6135-7a38-42b3-abc2-48dac1a73b06")
+	)
+	(wire
+		(pts
+			(xy 57.15 57.15) (xy 57.15 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d034d2eb-be0a-4185-8065-d0b840f0512d")
 	)
 	(wire
 		(pts
@@ -4043,6 +4063,17 @@
 		)
 		(uuid "41a2a7fc-68fa-447a-b430-a02a47cfb4bb")
 	)
+	(hierarchical_label "VIN_BRD"
+		(shape output)
+		(at 44.45 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f8ba21a-ad5f-4a2b-85d4-4f7db8d06765")
+	)
 	(hierarchical_label "Chainbus{I2C}"
 		(shape bidirectional)
 		(at 138.43 93.98 270)
@@ -4064,17 +4095,6 @@
 			(justify right)
 		)
 		(uuid "85c5d3cc-8953-4d60-b918-6a032441bd53")
-	)
-	(hierarchical_label "VIN_BRD"
-		(shape output)
-		(at 57.15 57.15 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bb4c179d-675d-4da2-bb86-1e85cf4d4229")
 	)
 	(hierarchical_label "Chainbus{SPI}"
 		(shape bidirectional)
@@ -7016,6 +7036,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 57.15 57.15 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e541cbda-0d9b-4d5f-8c2a-503f69246cf6")
+		(property "Reference" "#PWR0205"
+			(at 57.15 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VIN_CHAINBUS"
+			(at 57.15 46.736 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 57.15 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09e2be82-b5fe-4b69-824e-e28fbe38f6ce")
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/fdb595ff-e94b-4e80-8fe7-e7d367588ab2"
+					(reference "#PWR0205")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 67.31 57.15 0)
 		(mirror x)
@@ -7090,6 +7188,84 @@
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/fdb595ff-e94b-4e80-8fe7-e7d367588ab2"
 					(reference "#PWR0209")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 33.02 35.56 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f433cdd6-99f7-403e-9cfc-38c4e9ebefe3")
+		(property "Reference" "#PWR0232"
+			(at 33.02 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VIN_CHAINBUS"
+			(at 33.02 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 33.02 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5521eeb6-2239-4fa4-a1b0-626a03d7eb95")
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/fdb595ff-e94b-4e80-8fe7-e7d367588ab2"
+					(reference "#PWR0232")
 					(unit 1)
 				)
 			)

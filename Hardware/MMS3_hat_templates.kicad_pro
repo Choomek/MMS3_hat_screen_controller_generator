@@ -86,7 +86,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -99,7 +99,7 @@
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
-        "hole_to_hole": "warning",
+        "hole_to_hole": "error",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -150,8 +150,8 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.28,
-        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.1,
+        "min_hole_to_hole": 0.2,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 1,
@@ -214,10 +214,12 @@
       ],
       "track_widths": [
         0.0,
+        0.1,
         0.13,
+        0.15,
         0.2,
-        0.4,
-        0.6
+        0.25,
+        0.3
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -523,9 +525,9 @@
       {
         "bus_width": 12,
         "clearance": 0.15,
-        "diff_pair_gap": 0.1,
+        "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.1,
+        "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -543,7 +545,7 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.2258,
+        "diff_pair_width": 0.13,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -561,13 +563,13 @@
         "bus_width": 12,
         "clearance": 0.12,
         "diff_pair_gap": 0.12,
-        "diff_pair_width": 0.2187,
+        "diff_pair_width": 0.15,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "ETHERNET_100Ohm_diff",
         "pcb_color": "rgb(132, 0, 132)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgb(132, 0, 132)",
         "track_width": 0.15,
         "tuning_profile": "",
@@ -584,7 +586,7 @@
         "name": "GND",
         "pcb_color": "rgb(0, 0, 255)",
         "priority": 2,
-        "schematic_color": "rgb(0, 0, 194)",
+        "schematic_color": "rgb(0, 0, 255)",
         "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.5,
@@ -595,13 +597,31 @@
         "bus_width": 12,
         "clearance": 0.12,
         "diff_pair_gap": 0.12,
-        "diff_pair_width": 0.478,
+        "diff_pair_width": 0.15,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HDMI_100Ohm_diff",
+        "pcb_color": "rgb(132, 0, 0)",
+        "priority": 4,
+        "schematic_color": "rgb(132, 0, 0)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.12,
+        "diff_pair_gap": 0.12,
+        "diff_pair_width": 0.23,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "PCIe_85Ohm_diff",
         "pcb_color": "rgb(0, 194, 0)",
-        "priority": 6,
+        "priority": 7,
         "schematic_color": "rgb(0, 194, 0)",
         "track_width": 0.23,
         "tuning_profile": "",
@@ -633,9 +653,9 @@
         "microvia_drill": 0.1,
         "name": "SDIO_50Ohm_se",
         "pcb_color": "rgb(0, 132, 0)",
-        "priority": 7,
+        "priority": 8,
         "schematic_color": "rgb(0, 132, 0)",
-        "track_width": 2.8047,
+        "track_width": 0.35,
         "tuning_profile": "",
         "via_diameter": 0.5,
         "via_drill": 0.3,
@@ -644,7 +664,7 @@
       {
         "clearance": 0.12,
         "diff_pair_gap": 0.12,
-        "diff_pair_width": 0.2187,
+        "diff_pair_width": 0.15,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "Strobe_100Ohm",
@@ -660,13 +680,13 @@
         "bus_width": 12,
         "clearance": 0.12,
         "diff_pair_gap": 0.12,
-        "diff_pair_width": 0.3627,
+        "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "USB_90Ohm_diff",
         "pcb_color": "rgb(204, 102, 0)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgb(204, 102, 0)",
         "track_width": 0.2,
         "tuning_profile": "",
@@ -680,6 +700,30 @@
     },
     "net_colors": {},
     "netclass_assignments": {
+      "/User Area/HDMI Connector/HSTX.CLK+": [
+        "ETHERNET_100Ohm_diff"
+      ],
+      "/User Area/HDMI Connector/HSTX.CLK-": [
+        "ETHERNET_100Ohm_diff"
+      ],
+      "/User Area/HDMI Connector/HSTX.D0+": [
+        "ETHERNET_100Ohm_diff"
+      ],
+      "/User Area/HDMI Connector/HSTX.D0-": [
+        "ETHERNET_100Ohm_diff"
+      ],
+      "/User Area/HDMI Connector/HSTX.D1+": [
+        "ETHERNET_100Ohm_diff"
+      ],
+      "/User Area/HDMI Connector/HSTX.D1-": [
+        "ETHERNET_100Ohm_diff"
+      ],
+      "/User Area/HDMI Connector/HSTX.D2+": [
+        "ETHERNET_100Ohm_diff"
+      ],
+      "/User Area/HDMI Connector/HSTX.D2-": [
+        "ETHERNET_100Ohm_diff"
+      ],
       "VIN_CHAINBUS": [
         "PWR"
       ]
@@ -700,6 +744,10 @@
       {
         "netclass": "PWR",
         "pattern": "*+*V*"
+      },
+      {
+        "netclass": "GND",
+        "pattern": ""
       }
     ]
   },
@@ -1235,7 +1283,7 @@
         "uuid": "6596548a-44e0-46d8-8624-fd71cf4a3e17"
       }
     ],
-    "used_designators": "#FLG102,#FLG401-402,#FLG601-602,#FLG1301,#PWR109-110,#PWR301-317,#PWR401-403,#PWR505,#PWR601-653,#PWR701-732,#PWR801-815,#PWR901,#PWR1001-1005,#PWR1101-1104,#PWR1201-1205,#PWR1301-1320,#PWR1401-1408,#PWR1501-1505,#PWR1601-1620,#PWR1701-1704,C301,C401-420,C601-619,C701-711,C801-804,C1001,C1101,C1201,C1301-1324,C1601-1609,CN101,CN401,CN601,D101,D301,D401-403,D601-609,D701-704,D801-803,D1301-1303,D1401-1403,D1501-1504,D1601-1602,J301,J601-602,J701-702,J901,J1401,J1501,J1601,J1701,L401,L601,L701-702,L1301-1302,P701-702,P1401,P1501,PN601,Q1601,R101-102,R301-313,R401-406,R601-613,R701-723,R801-812,R901-908,R1001,R1101-1102,R1201-1202,R1301-1309,R1401-1411,R1501-1506,R1601-1617,R1701,S601-602,SW601-603,SW701-702,TP401-405,TP601-604,TP801-803,TP1301-1306,TP1401,TP1501,TP1601-1606,TP1701,U102,U301-302,U401-402,U601-602,U701-706,U801-802,U1001,U1101-1102,U1201,U1301-1302,U1601,U1701,USB901,USBC1401,USBC1501,X601-602,Y601,Y701,Y1601",
+    "used_designators": "#FLG102,#FLG401-402,#FLG601-602,#FLG1301,#PWR109-110,#PWR205,#PWR232,#PWR301-317,#PWR401-403,#PWR505,#PWR601-653,#PWR701-732,#PWR801-815,#PWR901,#PWR1001-1005,#PWR1101-1104,#PWR1201-1205,#PWR1301-1320,#PWR1401-1408,#PWR1501-1505,#PWR1601-1620,#PWR1701-1705,C301,C401-420,C601-619,C701-711,C801-804,C1001,C1101,C1201,C1301-1324,C1601-1609,CN101,CN401,CN601,D101,D301,D401-403,D601-609,D701-704,D801-803,D1301-1303,D1401-1403,D1501-1504,D1601-1602,J301,J601-602,J701-702,J901,J1401,J1501,J1601,J1701,L401,L601,L701-702,L1301-1302,P701-702,P1401,P1501,PN601,Q1601,R101-102,R301-313,R401-406,R601-625,R701-723,R801-812,R901-908,R1001,R1101-1102,R1201-1202,R1301-1309,R1401-1411,R1501-1506,R1601-1617,R1701-1702,S601-602,SW601-603,SW701-702,TP401-405,TP601-604,TP801-803,TP1301-1306,TP1401,TP1501,TP1601-1606,TP1701,U102,U301-302,U401-402,U601-602,U701-706,U801-802,U1001,U1101-1102,U1201,U1301-1302,U1601,U1701,USB901,USBC1401,USBC1501,X601-602,Y601,Y701,Y1601",
     "variants": []
   },
   "sheets": [
