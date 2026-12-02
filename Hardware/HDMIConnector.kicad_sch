@@ -1648,7 +1648,7 @@
 		)
 		(uuid "360fc1da-15e6-42f8-86c8-47b2f23e8ee5")
 	)
-	(label "HDMI_COMP.HDP"
+	(label "HDMI_COMP.HPD"
 		(at 114.3 111.76 0)
 		(effects
 			(font

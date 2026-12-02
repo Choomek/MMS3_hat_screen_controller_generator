@@ -7648,16 +7648,6 @@
 		)
 		(uuid "892f1a9b-19b1-4591-ab05-bac7995df036")
 	)
-	(bus
-		(pts
-			(xy 172.72 82.55) (xy 173.99 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e03b76d-2f43-4fb4-bf01-ad4bbf894a05")
-	)
 	(wire
 		(pts
 			(xy 208.28 106.68) (xy 208.28 90.17)
@@ -8328,6 +8318,16 @@
 		)
 		(uuid "4575277f-14cb-4ebc-84cc-e40de91cb44f")
 	)
+	(label "BOOT.D+"
+		(at 247.65 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "561a094f-bba4-4d38-a060-30d84ce0d1f9")
+	)
 	(label "SWD.SWCLK"
 		(at 148.59 118.11 0)
 		(effects
@@ -8497,16 +8497,6 @@
 			(justify left bottom)
 		)
 		(uuid "f654c1b7-8dd9-4d75-a82b-7f2c045fbe1a")
-	)
-	(label "ST-LINK.D+"
-		(at 247.65 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f71a8c24-7d5a-406d-bb5f-9ad43a988cc9")
 	)
 	(label "LED"
 		(at 137.16 170.18 0)

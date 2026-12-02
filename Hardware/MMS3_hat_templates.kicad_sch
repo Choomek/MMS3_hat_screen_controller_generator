@@ -2328,14 +2328,16 @@
 		(uuid "5a6b65ff-7e9d-4f93-9af7-84e89b9f4832")
 	)
 	(junction
+		(at 87.63 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7300fa37-0e19-4ef0-827a-26f26cb93555")
+	)
+	(junction
 		(at 80.01 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9497a369-d276-4e81-a883-05fc8f9c0337")
-	)
-	(no_connect
-		(at 97.79 83.82)
-		(uuid "55078ca8-b24d-493e-a987-f6e80735c671")
 	)
 	(wire
 		(pts
@@ -2376,6 +2378,16 @@
 			(type default)
 		)
 		(uuid "2a34c0f0-5334-4166-9442-e4cf95b25824")
+	)
+	(wire
+		(pts
+			(xy 43.18 88.9) (xy 48.26 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b341ca0-bc29-4849-bf37-1d65525fe9d8")
 	)
 	(bus
 		(pts
@@ -2426,6 +2438,16 @@
 			(type default)
 		)
 		(uuid "45dfbeab-2998-45b7-9b70-34ea634042c1")
+	)
+	(wire
+		(pts
+			(xy 87.63 113.03) (xy 128.27 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a50fff-b0e0-4e38-a8e1-62cc1cefac7e")
 	)
 	(bus
 		(pts
@@ -2486,6 +2508,16 @@
 			(type default)
 		)
 		(uuid "7fa91a0b-9185-4b0e-921d-3ee538e33d8e")
+	)
+	(wire
+		(pts
+			(xy 48.26 88.9) (xy 48.26 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8022ee21-1b4a-47cb-8eb2-a6b8c21e8fac")
 	)
 	(wire
 		(pts
@@ -2596,6 +2628,16 @@
 			(type default)
 		)
 		(uuid "cb6caa84-7a8b-41a8-8163-efadf61b4a62")
+	)
+	(wire
+		(pts
+			(xy 48.26 113.03) (xy 87.63 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f6915a-d257-443e-893d-6edcbbf22221")
 	)
 	(wire
 		(pts
@@ -11051,6 +11093,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 87.63 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38005688-de71-4eb7-b183-164c439bee1f")
+		(property "Reference" "#FLG0102"
+			(at 87.63 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 87.63 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 87.63 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a0ff390-d6aa-4b20-a911-8c34dc508ec1")
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
+					(reference "#FLG0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 170.18 180.34 0)
 		(mirror y)
@@ -14331,6 +14451,26 @@
 				(justify left)
 			)
 		)
+		(pin "Chainbus{UART}" bidirectional
+			(at 128.27 83.82 180)
+			(uuid "97611663-0333-41f2-9b26-4e3eb7b1465e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VIN_BRD" output
+			(at 128.27 113.03 180)
+			(uuid "b80bbf78-b899-4a75-a811-2a172e7fb198")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
@@ -14582,6 +14722,16 @@
 		(pin "SEL1" output
 			(at 43.18 74.93 0)
 			(uuid "6e7ecb55-a5b1-4827-94ef-f16e12da4026")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIN_BRD" output
+			(at 43.18 88.9 0)
+			(uuid "5b84ec89-27d4-494f-a8ef-e462e57f3230")
 			(effects
 				(font
 					(size 1.27 1.27)

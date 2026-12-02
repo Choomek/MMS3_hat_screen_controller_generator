@@ -2716,7 +2716,7 @@
 		)
 		(uuid "fe791933-ba4f-4683-b869-a223c91f0c68")
 	)
-	(label "PIO.D+"
+	(label "HMI.D-"
 		(at 191.77 95.25 180)
 		(effects
 			(font
@@ -2724,9 +2724,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "990a9edb-432f-4a01-803b-f28b00844541")
+		(uuid "1eb99d16-8e0c-4fb3-921c-90aa6ce09dc5")
 	)
-	(label "PIO.D-"
+	(label "HMI.D+"
 		(at 191.77 100.33 180)
 		(effects
 			(font
@@ -2734,9 +2734,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ceb32c4d-a577-4f9a-b74b-48a6cb888bd0")
+		(uuid "4cfc04e0-3595-429c-afa9-73eb9ce77516")
 	)
-	(hierarchical_label "PIO{USB}"
+	(hierarchical_label "HMI{USB}"
 		(shape input)
 		(at 196.85 91.44 0)
 		(effects
