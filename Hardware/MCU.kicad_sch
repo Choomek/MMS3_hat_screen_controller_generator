@@ -7578,7 +7578,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 74.93) (xy 129.54 74.93)
+			(xy 118.11 74.93) (xy 119.38 74.93)
 		)
 		(stroke
 			(width 0)
@@ -8718,7 +8718,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 100.33) (xy 119.38 100.33)
+			(xy 118.11 100.33) (xy 129.54 100.33)
 		)
 		(stroke
 			(width 0)
@@ -9016,6 +9016,16 @@
 		)
 		(uuid "0300371e-9ad2-4935-988c-fb958cfe4e2a")
 	)
+	(label "HDMI_D2-"
+		(at 119.38 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "051e852e-a78a-4270-8512-ea00695461d7")
+	)
 	(label "XOUT"
 		(at 66.04 105.41 180)
 		(effects
@@ -9075,6 +9085,16 @@
 			(justify right bottom)
 		)
 		(uuid "196948bd-a63e-491c-9682-d34603654a43")
+	)
+	(label "HDMI_D0-"
+		(at 119.38 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2147b36f-78c8-4d3e-b374-b8a9dd386f9e")
 	)
 	(label "MCU_COMP.SDA"
 		(at 200.66 78.74 180)
@@ -9326,15 +9346,25 @@
 		)
 		(uuid "5b4a5d88-aa46-4d5a-bd0a-271aa064178f")
 	)
-	(label "LED2"
-		(at 119.38 100.33 0)
+	(label "HDMI_D1+"
+		(at 119.38 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6105a538-c750-4329-a2fe-0eb552814629")
+		(uuid "5e649463-3290-47cb-aad0-fc9fe7081765")
+	)
+	(label "HDMI_D0+"
+		(at 119.38 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "604521f8-bd51-4549-9583-3484949b1446")
 	)
 	(label "HSTX.D2+"
 		(at 256.54 48.26 180)
@@ -9345,6 +9375,16 @@
 			(justify right bottom)
 		)
 		(uuid "670e07f4-6192-48f6-a719-2b4e6ee7650b")
+	)
+	(label "HDMI_CLK+"
+		(at 119.38 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c9ca5fa-67db-4efd-a801-afb89593b2db")
 	)
 	(label "HMI.D+"
 		(at 66.04 64.77 180)
@@ -9396,6 +9436,16 @@
 		)
 		(uuid "765ffe00-e131-45eb-b77b-10017c8c0b08")
 	)
+	(label "HDMI_D1-"
+		(at 119.38 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "76c82b10-bccd-4a2e-b4e0-d3bc4697833e")
+	)
 	(label "HSTX.D0+"
 		(at 256.54 58.42 180)
 		(effects
@@ -9445,6 +9495,16 @@
 			(justify right bottom)
 		)
 		(uuid "8a49df57-b5a9-4900-97f9-b0231d1efe7c")
+	)
+	(label "HDMI_D2+"
+		(at 119.38 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c5c63ed-79fb-486e-814f-154920690dfe")
 	)
 	(label "HSTX.D2-"
 		(at 256.54 50.8 180)
@@ -9616,6 +9676,16 @@
 		)
 		(uuid "bd2ce0a2-6ed1-4281-bcb9-db0b45bdd277")
 	)
+	(label "LED2"
+		(at 119.38 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd614622-9e89-4919-8aff-87f6e32a05a3")
+	)
 	(label "MCU_COMP.HPD"
 		(at 119.38 69.85 0)
 		(effects
@@ -9655,6 +9725,16 @@
 			(justify left bottom)
 		)
 		(uuid "c488b2fb-e333-4283-8919-412b0b4314c2")
+	)
+	(label "SRAM_CS"
+		(at 119.38 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0f756ad-e1a1-4125-9e20-8c0884d8a350")
 	)
 	(label "HSTX.D0-"
 		(at 162.56 82.55 0)
@@ -9725,6 +9805,16 @@
 			(justify left bottom)
 		)
 		(uuid "e5cbc075-04ce-4086-a946-442ac7103772")
+	)
+	(label "HDMI_CLK-"
+		(at 119.38 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e602dbb0-30a0-4791-8d17-499b44539f51")
 	)
 	(label "MCU_QSPI.IO3"
 		(at 66.04 92.71 180)
@@ -9821,14 +9911,14 @@
 	)
 	(hierarchical_label "WD_WAKE"
 		(shape input)
-		(at 129.54 105.41 0)
+		(at 129.54 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "27c7b061-07c5-4cf6-ba6c-3507a11c471d")
+		(uuid "3ec3a373-2230-44ac-99e2-fc3518f974ed")
 	)
 	(hierarchical_label "Chainbus{UART}"
 		(shape bidirectional)
@@ -9929,17 +10019,6 @@
 		)
 		(uuid "ac308890-381b-4b72-8526-b9874921d127")
 	)
-	(hierarchical_label "WD_DONE"
-		(shape input)
-		(at 129.54 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "addea6c6-cd91-46d2-ba67-ea2ca5270469")
-	)
 	(hierarchical_label "QSPI_CS_SRAM"
 		(shape input)
 		(at 154.94 67.31 0)
@@ -9953,14 +10032,14 @@
 	)
 	(hierarchical_label "TOUCH_IRQ"
 		(shape input)
-		(at 129.54 74.93 0)
+		(at 129.54 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "d5371043-5ac0-45c0-8928-d9c42607f332")
+		(uuid "d3089718-06cb-4a77-8047-cd6acd2169f2")
 	)
 	(hierarchical_label "TOUCH{SPI}"
 		(shape input)
@@ -9983,6 +10062,17 @@
 			(justify left)
 		)
 		(uuid "f108e5b2-4aa1-4ec1-a6f4-683786c40002")
+	)
+	(hierarchical_label "WD_DONE"
+		(shape input)
+		(at 129.54 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f85d2f8f-16a2-4d24-aa94-4aa559f8544f")
 	)
 	(rule_area
 		(exclude_from_sim no)

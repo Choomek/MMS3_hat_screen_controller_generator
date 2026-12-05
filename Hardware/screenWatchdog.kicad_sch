@@ -1543,6 +1543,16 @@
 		)
 		(uuid "fe66a5da-ef28-40ed-9f35-69ebc54b09b5")
 	)
+	(label "DELAY"
+		(at 138.43 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "57987c4d-dc29-4031-ad9e-3adeff9e6a35")
+	)
 	(hierarchical_label "WD_WAKE"
 		(shape input)
 		(at 171.45 77.47 0)
