@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "project": "MMS3_hat_templates.kicad_pro",
+  "current": "2026-12-10_1522",
+  "runs": {
+    "2026-12-10_1522": {
+      "source_hashes": {
+        "MMS3_hat_templates.kicad_sch": "sha256:f5a6855ef0ec68258f888e2495a6545e2fb3112f3681e3088a32c9ba223d27f4",
+        "MMS3_hat_templates.kicad_pcb": "sha256:68a205e1610fccc1c0b6e6354dce188053f9232bcbd8acc65852dc321d17cc1a",
+        "schematic.json": "sha256:7d272ff127bdd9a81f19ea58d2922650693f80e29301c743e8ec642d67baba7c",
+        "pcb.json": "sha256:61043606c3d6e2c27fd2fb886883d6b5eb5006caed20237725dd2e59874e0f19"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "emc": "emc.json",
+        "thermal": "thermal.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py MMS3_hat_templates.kicad_sch"
+      },
+      "generated": "2026-12-10T15:22:50+01:00",
+      "pinned": false
+    }
+  }
+}
