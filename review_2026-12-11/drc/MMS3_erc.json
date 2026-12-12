@@ -1,0 +1,2500 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-11T03:57:58",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd",
+            "violations": [
+                {
+                    "description": "Symbol 'SYM_ESD_Small' doesn't match copy in library 'Graphic'",
+                    "items": [
+                        {
+                            "description": "Symbol #SYM1 [SYM_ESD_Small]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 246.38
+                            },
+                            "uuid": "72afd1d0-1268-4c16-97de-13522af1cda9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'QRcode'",
+                    "items": [
+                        {
+                            "description": "Symbol #SYM2 [SYM_Flash_Large]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 255.27
+                            },
+                            "uuid": "eb23fd7e-0e68-4dd9-8070-ca5a6411efc7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'SYM_Flash_Large' doesn't match copy in library 'Graphic'",
+                    "items": [
+                        {
+                            "description": "Symbol #SYM2 [SYM_Flash_Large]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 255.27
+                            },
+                            "uuid": "eb23fd7e-0e68-4dd9-8070-ca5a6411efc7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'USB_C_Receptacle_USB2.0_16P' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J800 [USB_C_Receptacle_USB2.0_16P]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 88.9
+                            },
+                            "uuid": "a5962a14-c7e2-4fe2-9a0f-9ece6108d640"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C800 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 138.43,
+                                "y": 77.47
+                            },
+                            "uuid": "3f59c769-7f23-40a7-968c-a8616e200f3e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'RJ45_LED_Shielded' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J9 [RJ45_LED_Shielded]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 101.6
+                            },
+                            "uuid": "fb3c9ad9-1d79-4f04-a773-4e952284bfd6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_01x02]",
+                            "pos": {
+                                "x": 146.05,
+                                "y": 106.68
+                            },
+                            "uuid": "e915a959-e4ad-44b9-84ac-7b5b9f3a42a1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TVS-Uni,SMF58CA' doesn't match copy in library 'PCM_JLCPCB-Diodes'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [TVS-Uni,SMF58CA]",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 142.24
+                            },
+                            "uuid": "3da5dbbe-dcfe-4cdb-9f04-1e53858fe472"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,24kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R33 [0402,24kΩ]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 137.16
+                            },
+                            "uuid": "8b3eb571-bee7-4722-b602-762107d92c43"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,24kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R34 [0402,24kΩ]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 147.32
+                            },
+                            "uuid": "6f0409ee-0fe1-47bd-8cbe-bce7b6f2f038"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,10uF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C30 [0805,10uF,(2)]",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 137.16
+                            },
+                            "uuid": "2a177cdf-81a3-46de-ba0a-57791849aaf1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Four items connected at 1143000, 1422400",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 13.97 mm",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 142.24
+                            },
+                            "uuid": "8148e733-e4a1-462e-ae51-d400fd4fa63a"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 142.24
+                            },
+                            "uuid": "a6ff54ff-2442-49d2-b099-92c280b9fe0d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Symbol '0805,10uF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C31 [0805,10uF,(2)]",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 147.32
+                            },
+                            "uuid": "7544d730-d694-4119-9514-43bb3cb79016"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,10uF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C32 [0805,10uF,(2)]",
+                            "pos": {
+                                "x": 123.19,
+                                "y": 137.16
+                            },
+                            "uuid": "dbe79e01-4e01-420f-8d2c-c38ffe742de9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Four items connected at 1231900, 1422400",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 142.24
+                            },
+                            "uuid": "a6ff54ff-2442-49d2-b099-92c280b9fe0d"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 123.19,
+                                "y": 142.24
+                            },
+                            "uuid": "9a77d33f-4a16-4227-8bb6-b6c9c1d80984"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Symbol '0805,10uF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C33 [0805,10uF,(2)]",
+                            "pos": {
+                                "x": 123.19,
+                                "y": 147.32
+                            },
+                            "uuid": "68a6a2b5-2f2c-467f-bb63-9b4c5f605e97"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,10uF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C34 [0805,10uF,(2)]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 137.16
+                            },
+                            "uuid": "b245434e-b118-4c1e-97ea-e1c71723aa65"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Four items connected at 1320800, 1422400",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 123.19,
+                                "y": 142.24
+                            },
+                            "uuid": "9a77d33f-4a16-4227-8bb6-b6c9c1d80984"
+                        },
+                        {
+                            "description": "Vertical Wire, length 1.27 mm",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 142.24
+                            },
+                            "uuid": "5a8257ee-dc3f-43f6-a5e9-446f13540b59"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Symbol '0805,10uF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C35 [0805,10uF,(2)]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 147.32
+                            },
+                            "uuid": "bf0aca75-0a5c-4c03-b29c-5494297981bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,220nF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C38 [0805,220nF]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 137.16
+                            },
+                            "uuid": "1b2b74a9-f57f-436d-84cb-2c9a164ed6d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,220nF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C39 [0805,220nF]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 147.32
+                            },
+                            "uuid": "34ed8784-5e78-48bc-939c-88d2d6fd8bda"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Four items connected at 2362200, 1346200",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 236.22,
+                                "y": 143.51
+                            },
+                            "uuid": "3786180b-4f9e-4127-9f41-e122a2713221"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 12.70 mm",
+                            "pos": {
+                                "x": 236.22,
+                                "y": 134.62
+                            },
+                            "uuid": "e63ee753-0e71-44c8-9db8-938c8aba6b19"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Symbol '0402,100nF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C74 [0402,100nF]",
+                            "pos": {
+                                "x": 238.76,
+                                "y": 86.36
+                            },
+                            "uuid": "42857543-a920-48db-b132-146d98b57fd2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,22uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C41 [0805,22uF]",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 146.05
+                            },
+                            "uuid": "44c13468-03c7-4a82-85f5-e0eafa88b270"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,22uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C42 [0805,22uF]",
+                            "pos": {
+                                "x": 261.62,
+                                "y": 146.05
+                            },
+                            "uuid": "1e161fea-9cb9-43b5-85d5-093fb324b73c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C69 [0402,100nF]",
+                            "pos": {
+                                "x": 267.97,
+                                "y": 86.36
+                            },
+                            "uuid": "09db29c6-0aa3-4bd8-bc81-86ba8fb3d34b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,22uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C45 [0805,22uF]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 146.05
+                            },
+                            "uuid": "b8411cb9-2075-4113-a383-01383ac8955c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Four items connected at 2768600, 1346200",
+                    "items": [
+                        {
+                            "description": "Symbol TP19 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 276.86,
+                                "y": 134.62
+                            },
+                            "uuid": "0824c61b-eb32-4b74-92aa-65937aad1e19"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 276.86,
+                                "y": 134.62
+                            },
+                            "uuid": "45dfe889-a612-4d44-a55f-c7c027803c34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Symbol '0805,22uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C46 [0805,22uF]",
+                            "pos": {
+                                "x": 276.86,
+                                "y": 146.05
+                            },
+                            "uuid": "02898f06-a2e3-4791-bcf7-9c41c24d2cda"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0805,22uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C47 [0805,22uF]",
+                            "pos": {
+                                "x": 285.75,
+                                "y": 146.05
+                            },
+                            "uuid": "99e5c4b6-b852-4bad-9db3-092fd91059e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Four items connected at 2997200, 1473200",
+                    "items": [
+                        {
+                            "description": "Symbol TP18 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 299.72,
+                                "y": 147.32
+                            },
+                            "uuid": "c7187e58-45fc-438c-925f-22f438bb1587"
+                        },
+                        {
+                            "description": "Vertical Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 299.72,
+                                "y": 144.78
+                            },
+                            "uuid": "287173ed-c304-437b-afc1-1aad8d30ef10"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'TJA1044GTK_3Z'",
+                    "items": [
+                        {
+                            "description": "Symbol U501 [TJA1044GTK_3Z]",
+                            "pos": {
+                                "x": 153.67,
+                                "y": 95.25
+                            },
+                            "uuid": "6f1ded70-16f0-400c-964a-aaa8ecc9b113"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R501 [0402,10kΩ]",
+                            "pos": {
+                                "x": 179.07,
+                                "y": 113.03
+                            },
+                            "uuid": "093fea4d-9987-4105-8c5d-f11ac3947424"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Slide-SW'",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 [SK12D07VG5]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 96.52
+                            },
+                            "uuid": "768a03c5-3c52-4097-8c86-ee2c3aaac720"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Slide-SW'",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 [SK12D07VG5]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 96.52
+                            },
+                            "uuid": "768a03c5-3c52-4097-8c86-ee2c3aaac720"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'LED,0603,Red' doesn't match copy in library 'PCM_JLCPCB-Diodes'",
+                    "items": [
+                        {
+                            "description": "Symbol D6 [LED,0603,Red]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 102.87
+                            },
+                            "uuid": "50d2b4d4-ef59-4830-9cdf-5c6541df6ff7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,1kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R31 [0402,1kΩ]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 111.76
+                            },
+                            "uuid": "255b45be-cb7c-4c3b-8af7-686e4e2418ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R802 [0402,10kΩ]",
+                            "pos": {
+                                "x": 93.98,
+                                "y": 113.03
+                            },
+                            "uuid": "d7343053-7a5c-4f0f-a85b-9136b8673a7a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R803 [0402,22kΩ]",
+                            "pos": {
+                                "x": 99.06,
+                                "y": 119.38
+                            },
+                            "uuid": "f320d772-7c34-4f5e-a99c-ab15c5f0ff86"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R804 [0402,10kΩ]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 119.38
+                            },
+                            "uuid": "c6f69423-5a9a-4e4d-b9d2-bd6132d269a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'FSUSB42UMX'",
+                    "items": [
+                        {
+                            "description": "Symbol U801 [FSUSB42UMX]",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 100.33
+                            },
+                            "uuid": "c09e4403-b150-4e61-8ebb-bd115113acd2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C312 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 148.59,
+                                "y": 85.09
+                            },
+                            "uuid": "23bcb496-41dd-4b57-bbd1-8bf794a5a670"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library '86093488324755V1LF'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [86093488324755V1LF]",
+                            "pos": {
+                                "x": 162.56,
+                                "y": 99.06
+                            },
+                            "uuid": "880be80d-7bb1-49c2-8dd2-1d324b4b6d9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Tact-sw'",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 [TC-6615Z-12.5-260]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 242.57
+                            },
+                            "uuid": "c85f942c-affb-447f-ae78-05547bb20050"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Tact-sw'",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 [TC-6615Z-12.5-260]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 242.57
+                            },
+                            "uuid": "c85f942c-affb-447f-ae78-05547bb20050"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Tact-sw'",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 [TC-6615Z-12.5-260]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 185.42
+                            },
+                            "uuid": "1ac763ba-6b78-47cd-a6c4-a3f527bf3a35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Tact-sw'",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 [TC-6615Z-12.5-260]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 185.42
+                            },
+                            "uuid": "1ac763ba-6b78-47cd-a6c4-a3f527bf3a35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '0402,1kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R40 [0402,1kΩ]",
+                            "pos": {
+                                "x": 314.96,
+                                "y": 74.93
+                            },
+                            "uuid": "c89d3542-62f5-4e65-aa12-eb5ca3d17bfa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,1kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R27 [0402,1kΩ]",
+                            "pos": {
+                                "x": 314.96,
+                                "y": 85.09
+                            },
+                            "uuid": "657388d0-c5df-4fc3-973b-074f0c63720c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FixLed307'",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 [FixLed307]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 74.93
+                            },
+                            "uuid": "f7dcbe85-d4ea-4998-918d-4ff053880469"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'FixLed307'",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 [FixLed307]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 74.93
+                            },
+                            "uuid": "f7dcbe85-d4ea-4998-918d-4ff053880469"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FixLed307'",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 [FixLed307]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 85.09
+                            },
+                            "uuid": "ed63caea-4e3f-404f-adac-af8719e39371"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'FixLed307'",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 [FixLed307]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 85.09
+                            },
+                            "uuid": "ed63caea-4e3f-404f-adac-af8719e39371"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG0907 [PWR_FLAG]",
+                            "pos": {
+                                "x": 363.22,
+                                "y": 292.1
+                            },
+                            "uuid": "40d2684f-94b9-4d2a-b35b-f15e9d7a95cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Ferrite,0603' doesn't match copy in library 'PCM_JLCPCB-Inductors'",
+                    "items": [
+                        {
+                            "description": "Symbol FB401 [Ferrite,0603]",
+                            "pos": {
+                                "x": 384.81,
+                                "y": 294.64
+                            },
+                            "uuid": "5720a0b0-2d4d-47bf-8918-bd98ecb9725f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Crystal, 25MHz, 11pF' doesn't match copy in library 'PCM_JLCPCB-Crystals'",
+                    "items": [
+                        {
+                            "description": "Symbol X1 [Crystal, 25MHz, 11pF]",
+                            "pos": {
+                                "x": 483.87,
+                                "y": 283.21
+                            },
+                            "uuid": "8e044029-656b-47c9-9cc3-fcda7e72a90c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Crystal, 32.768kHz, 13pF' doesn't match copy in library 'PCM_JLCPCB-Crystals'",
+                    "items": [
+                        {
+                            "description": "Symbol X2 [Crystal, 32.768kHz, 13pF]",
+                            "pos": {
+                                "x": 486.41,
+                                "y": 241.3
+                            },
+                            "uuid": "4b18ed3c-8e91-4d3f-be75-71ca69930994"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R902 [0402,22Ω]",
+                            "pos": {
+                                "x": 88.9,
+                                "y": 101.6
+                            },
+                            "uuid": "2df00ee5-8551-429f-932f-8d10559f0783"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R903 [0402,22Ω]",
+                            "pos": {
+                                "x": 88.9,
+                                "y": 104.14
+                            },
+                            "uuid": "902872e2-599c-48ad-a7ad-9f3ff2c67158"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R20 [0402,22Ω]",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 110.49
+                            },
+                            "uuid": "051445ae-4104-49e4-b206-4d540758aa55"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R21 [0402,22Ω]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 110.49
+                            },
+                            "uuid": "f0ff3f9d-0eee-49ee-b9d7-db8d8981bb38"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R906 [0402,22Ω]",
+                            "pos": {
+                                "x": 109.22,
+                                "y": 92.71
+                            },
+                            "uuid": "de93c242-4d2b-414c-920c-e7b7e0a73fd3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R907 [0402,22Ω]",
+                            "pos": {
+                                "x": 109.22,
+                                "y": 95.25
+                            },
+                            "uuid": "e7a67842-11d3-4459-b604-fb6d04b85b07"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CH334P'",
+                    "items": [
+                        {
+                            "description": "Symbol U302 [CH334P]",
+                            "pos": {
+                                "x": 143.51,
+                                "y": 88.9
+                            },
+                            "uuid": "4631e8ab-7686-48d4-bb61-455883535f34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C900 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 68.58
+                            },
+                            "uuid": "bebd355f-03c1-4788-9e6b-6b65f90c5ad0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C902 [0402,10uF]",
+                            "pos": {
+                                "x": 154.94,
+                                "y": 68.58
+                            },
+                            "uuid": "9095cc0f-5d80-48e6-a397-9cf06731095c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,1uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C904 [0402,1uF]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 68.58
+                            },
+                            "uuid": "d9cc01d2-7c13-4651-a118-c607c1e58b44"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R16 [0402,22Ω]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 105.41
+                            },
+                            "uuid": "f6d7d988-33c2-4303-a8fa-1e0401073b03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R17 [0402,22Ω]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 107.95
+                            },
+                            "uuid": "66b0b200-ad51-4505-bde1-b5fb112bebe3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,1kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R308 [0402,1kΩ]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 100.33
+                            },
+                            "uuid": "82268659-d350-4c5f-aeb7-615190217038"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Crystal_GND24' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol Y900 [Crystal_GND24]",
+                            "pos": {
+                                "x": 189.23,
+                                "y": 87.63
+                            },
+                            "uuid": "f345566c-905c-4483-bdb8-20db4a585124"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R18 [0402,22Ω]",
+                            "pos": {
+                                "x": 191.77,
+                                "y": 115.57
+                            },
+                            "uuid": "8a22f97c-137b-4519-872d-9ea165a4b0a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R19 [0402,22Ω]",
+                            "pos": {
+                                "x": 194.31,
+                                "y": 115.57
+                            },
+                            "uuid": "b00311df-55ca-4ff7-ac69-f11a1dbfbc7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LED,0603,Red' doesn't match copy in library 'PCM_JLCPCB-Diodes'",
+                    "items": [
+                        {
+                            "description": "Symbol D301 [LED,0603,Red]",
+                            "pos": {
+                                "x": 209.55,
+                                "y": 100.33
+                            },
+                            "uuid": "1d82c300-fce9-4a3d-9239-23bed5b0dc8c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R700 [0402,100kΩ]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 49.53
+                            },
+                            "uuid": "c56b9f06-d7c9-4fda-969b-1810be6db615"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C706 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 62.23
+                            },
+                            "uuid": "ada89916-8db3-4038-81cb-4a52977ecfa3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,1uF' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C700 [0402,1uF]",
+                            "pos": {
+                                "x": 46.99,
+                                "y": 43.18
+                            },
+                            "uuid": "13fcbf87-33e8-406f-bf3b-f55bf95cc66a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Crystal_GND24' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol Y700 [Crystal_GND24]",
+                            "pos": {
+                                "x": 46.99,
+                                "y": 81.28
+                            },
+                            "uuid": "793562eb-be72-4e46-95dc-48cc02bb5fe6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C701 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 43.18
+                            },
+                            "uuid": "251e72c8-b2e5-4bac-8b5c-5a620b1c2a5a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R715 [0402,22Ω]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 118.11
+                            },
+                            "uuid": "f32e7bfe-d8d2-4f75-859b-0edb267b035c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R716 [0402,22Ω]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 120.65
+                            },
+                            "uuid": "2dc3c247-2f8d-4e38-a396-c2003cbae716"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C702 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 43.18
+                            },
+                            "uuid": "74b4f221-dcdf-48ce-ae0e-38af9d0315bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R702 [0402,100kΩ]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 62.23
+                            },
+                            "uuid": "fe226731-9d1f-44f3-8314-62a15c739fc6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C703 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 73.66,
+                                "y": 43.18
+                            },
+                            "uuid": "2d8dd8f8-ad20-4925-afae-c65ee829148e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R714 [0402,100Ω]",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 115.57
+                            },
+                            "uuid": "4fae5720-d24b-4bf8-a326-72cec7850dd5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R705 [0402,10kΩ]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 74.93
+                            },
+                            "uuid": "f0fe412c-7117-4ed2-8f9e-344ebb5b9dbb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R706 [0402,10kΩ]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 77.47
+                            },
+                            "uuid": "b6d4022d-1dff-4d59-b7e5-2b34b0babe77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R708 [0402,22Ω]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 85.09
+                            },
+                            "uuid": "9a003531-bd34-488b-9174-c7d247877055"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C704 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 82.55,
+                                "y": 43.18
+                            },
+                            "uuid": "95fc7b8d-f96b-4590-92a7-381864c6cb1f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100nF,(2)' doesn't match copy in library 'PCM_JLCPCB-Capacitors'",
+                    "items": [
+                        {
+                            "description": "Symbol C705 [0402,100nF,(2)]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 43.18
+                            },
+                            "uuid": "119164dc-1258-412c-9a2f-277f6db393c9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,22Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R704 [0402,22Ω]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 69.85
+                            },
+                            "uuid": "4efecd26-060c-4b5a-a869-8b0d772cce61"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,220Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R707 [0402,220Ω]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 153.67
+                            },
+                            "uuid": "ae6f20e3-0a2b-487d-a6cc-85e15d2e8711"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LED,0603,Red' doesn't match copy in library 'PCM_JLCPCB-Diodes'",
+                    "items": [
+                        {
+                            "description": "Symbol D700 [LED,0603,Red]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 162.56
+                            },
+                            "uuid": "a26443d0-48d4-4219-bd3e-41e30b4bf6c0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LED,0603,Red' doesn't match copy in library 'PCM_JLCPCB-Diodes'",
+                    "items": [
+                        {
+                            "description": "Symbol D701 [LED,0603,Red]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 172.72
+                            },
+                            "uuid": "16495f4c-24a8-46cb-83af-798af2344a35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,220Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R713 [0402,220Ω]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 181.61
+                            },
+                            "uuid": "60850964-274a-44f1-a977-4e93a3289a1a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R701 [0402,10kΩ]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 52.07
+                            },
+                            "uuid": "4c199a95-a245-4b79-9d5d-9a479f6ac1e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R703 [0402,10kΩ]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 62.23
+                            },
+                            "uuid": "11f028fc-faff-497f-a5de-b04bdecfa085"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Conn_01x06_Pin' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_01x06_Pin]",
+                            "pos": {
+                                "x": 210.82,
+                                "y": 82.55
+                            },
+                            "uuid": "13bfadc9-b5f5-4355-9369-f6e4e370df33"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,1.5kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R712 [0402,1.5kΩ]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 102.87
+                            },
+                            "uuid": "cf6062fa-a610-4879-8878-265cde888784"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'NPN,MMST3904' doesn't match copy in library 'PCM_JLCPCB-Transistors'",
+                    "items": [
+                        {
+                            "description": "Symbol Q700 [NPN,MMST3904]",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 91.44
+                            },
+                            "uuid": "ced9bdb5-10af-48fb-b481-dd3120b3d837"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,10kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R709 [0402,10kΩ]",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 85.09
+                            },
+                            "uuid": "7a295f0c-152b-4ea4-9f82-0bf71227ba09"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,24kΩ' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R711 [0402,24kΩ]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 97.79
+                            },
+                            "uuid": "9b5df904-cf09-4d89-b23e-009b36e2f757"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '0402,100Ω' doesn't match copy in library 'PCM_JLCPCB-Resistors'",
+                    "items": [
+                        {
+                            "description": "Symbol R710 [0402,100Ω]",
+                            "pos": {
+                                "x": 261.62,
+                                "y": 91.44
+                            },
+                            "uuid": "b9c66026-2e61-431e-96ec-a201c1f85693"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '256Kbit, I2C' doesn't match copy in library 'PCM_JLCPCB-Memory'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [256Kbit, I2C]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 99.06
+                            },
+                            "uuid": "d0c315f6-e4c9-4c5b-b94a-aca690e184e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Four items connected at 1803400, 939800",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 7.62 mm",
+                            "pos": {
+                                "x": 180.34,
+                                "y": 93.98
+                            },
+                            "uuid": "0c759e90-5f22-4e19-89d9-2e8d47467ab4"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 27.94 mm",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 93.98
+                            },
+                            "uuid": "d3701de8-3915-43e8-8a59-b64868cc3aed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                }
+            ]
+        },
+        {
+            "path": "/USB switch1/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/1b16898e-d846-40ff-b34e-b932b9f35bb8",
+            "violations": []
+        },
+        {
+            "path": "/CAN_TR1/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/8329e181-fea6-43ec-bb30-963882d9c26d",
+            "violations": []
+        },
+        {
+            "path": "/CAN_TR2/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/307a68f1-f486-4a0f-b1cd-0d4ec3697ff2",
+            "violations": []
+        },
+        {
+            "path": "/Slide-SW/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/52278dca-3c86-4d4d-a41d-beb466f3ebfa",
+            "violations": [
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 Pin 4 [4, Unspecified, Line]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 90.17
+                            },
+                            "uuid": "ad0a7de2-7e84-43b1-8cf5-8ea8a7ccfc5f"
+                        },
+                        {
+                            "description": "Symbol #PWR063 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 90.17
+                            },
+                            "uuid": "65dc4f92-71cf-4f6e-be42-40a334e58192"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 Pin 3 [3, Unspecified, Line]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 92.71
+                            },
+                            "uuid": "7c9c82ce-f10d-483c-ad91-b1b973c9a87a"
+                        },
+                        {
+                            "description": "Symbol D6 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 99.06
+                            },
+                            "uuid": "ae53a83a-b94f-49bb-8e1f-3a7cec2f920d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 Pin 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 95.25
+                            },
+                            "uuid": "35ddb82d-c266-4449-be8c-61456a4540b7"
+                        },
+                        {
+                            "description": "Symbol #PWR057 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 95.25
+                            },
+                            "uuid": "22e3fb63-6198-40a7-94e4-3668e9e09cf4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 Pin 5 [5, Unspecified, Line]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 100.33
+                            },
+                            "uuid": "8aa42a7b-a17c-4e6a-a54c-5ccfcc988fbe"
+                        },
+                        {
+                            "description": "Symbol #PWR064 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 100.33
+                            },
+                            "uuid": "fa43c068-291d-44a7-ac4d-a58081a084c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Interboard_connector/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/05cbb48a-06b7-415e-80f6-4593be6cf8dc",
+            "violations": []
+        },
+        {
+            "path": "/MCU/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/5f3b948b-a729-4ec4-a238-167eba9d3bd6",
+            "violations": [
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 Pin 3 [C, Unspecified, Line]",
+                            "pos": {
+                                "x": 76.2,
+                                "y": 237.49
+                            },
+                            "uuid": "fef25f70-fc74-4809-bb47-990520f79f64"
+                        },
+                        {
+                            "description": "Symbol #PWR062 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 242.57
+                            },
+                            "uuid": "4601abd6-41e3-493b-a127-b3930cdeacaf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 Pin 4 [D, Unspecified, Line]",
+                            "pos": {
+                                "x": 76.2,
+                                "y": 247.65
+                            },
+                            "uuid": "1f297e89-24d5-40e6-838c-73dba9a11204"
+                        },
+                        {
+                            "description": "Symbol #PWR0421 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 248.92
+                            },
+                            "uuid": "5d421560-176c-45c1-ba55-548825d5754c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 Pin 1 [A, Unspecified, Line]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 237.49
+                            },
+                            "uuid": "a6f47558-2554-4f75-9d27-b1cc687adc90"
+                        },
+                        {
+                            "description": "Symbol R12 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 231.14
+                            },
+                            "uuid": "633155d3-1bc1-4e69-acc4-d431c16d3da4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 Pin 2 [B, Unspecified, Line]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 247.65
+                            },
+                            "uuid": "8e732e0b-edf3-4e46-b23f-97e4a76f10a8"
+                        },
+                        {
+                            "description": "Symbol #PWR0421 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 248.92
+                            },
+                            "uuid": "5d421560-176c-45c1-ba55-548825d5754c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 Pin 3 [C, Unspecified, Line]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 180.34
+                            },
+                            "uuid": "00e08da5-e38c-44b6-942a-7a05139b5088"
+                        },
+                        {
+                            "description": "Symbol #PWR058 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 185.42
+                            },
+                            "uuid": "16be681b-c9f3-47d7-8814-5a009d6d4e27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 Pin 4 [D, Unspecified, Line]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 190.5
+                            },
+                            "uuid": "9f229769-56dd-4bd9-b859-58f13222667f"
+                        },
+                        {
+                            "description": "Symbol #PWR045 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 195.58
+                            },
+                            "uuid": "413f1d5d-6f17-4953-a48c-9f8c3d8b2393"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 Pin 1 [A, Unspecified, Line]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 180.34
+                            },
+                            "uuid": "d7d550e1-4dca-4640-bfdb-1dd69a4a5ae2"
+                        },
+                        {
+                            "description": "Symbol TP5 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 170.18
+                            },
+                            "uuid": "5f14b108-d9c9-4a36-8d40-0a0ee6ac35ef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 Pin 2 [B, Unspecified, Line]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 190.5
+                            },
+                            "uuid": "8d1f551c-e157-4a08-99fa-7c27d0a34475"
+                        },
+                        {
+                            "description": "Symbol SW5 Pin 4 [D, Unspecified, Line]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 190.5
+                            },
+                            "uuid": "9f229769-56dd-4bd9-b859-58f13222667f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol X1 Pin 4 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 476.25,
+                                "y": 280.67
+                            },
+                            "uuid": "d71a29ad-178a-4002-a909-b4f99198f976"
+                        },
+                        {
+                            "description": "Symbol #PWR033 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 472.44,
+                                "y": 280.67
+                            },
+                            "uuid": "9bbaf373-bd81-4719-9e0e-f5542bb06cea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol X1 Pin 1 [OSC, Unspecified, Line]",
+                            "pos": {
+                                "x": 476.25,
+                                "y": 285.75
+                            },
+                            "uuid": "7d65e846-a7ac-45ee-b50c-6013a33d8ecb"
+                        },
+                        {
+                            "description": "Symbol C11 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 471.17,
+                                "y": 290.83
+                            },
+                            "uuid": "498a96e6-b793-424e-92c9-b88b522f2684"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol X2 Pin 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 481.33,
+                                "y": 241.3
+                            },
+                            "uuid": "65a0bb02-9f33-42fa-b50b-3a37fe263d3a"
+                        },
+                        {
+                            "description": "Symbol C9 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 477.52,
+                                "y": 243.84
+                            },
+                            "uuid": "53e7257e-4afb-43f9-b199-36046d6fa097"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol X2 Pin 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 491.49,
+                                "y": 241.3
+                            },
+                            "uuid": "5a3a44e5-a9a3-4c5c-a149-06908824e6c9"
+                        },
+                        {
+                            "description": "Symbol C8 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 495.3,
+                                "y": 243.84
+                            },
+                            "uuid": "eb71ab1f-469a-43e5-926f-d5fed8e802ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol X1 Pin 3 [OSC, Unspecified, Line]",
+                            "pos": {
+                                "x": 491.49,
+                                "y": 280.67
+                            },
+                            "uuid": "80405d6b-7d3e-4f1c-873b-d9eae25ff04b"
+                        },
+                        {
+                            "description": "Symbol C10 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 497.84,
+                                "y": 290.83
+                            },
+                            "uuid": "6a0b0646-3f3d-4277-b3ae-e7a0139baefb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol X1 Pin 2 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 491.49,
+                                "y": 285.75
+                            },
+                            "uuid": "5c34040b-5eef-4aa0-b3fd-5b343e74794d"
+                        },
+                        {
+                            "description": "Symbol #PWR034 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 492.76,
+                                "y": 285.75
+                            },
+                            "uuid": "1ab90405-f41f-466e-976a-e895f00a8e39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/MMS_CONNECTOR_DOWNSTREAM/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/a6ca7ca5-4c0e-464e-82f5-a53cfbfe6671",
+            "violations": []
+        },
+        {
+            "path": "/MMS_CONNECTOR_UPSTREAM/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/6880911b-5e0f-43e9-b80f-d604a9541b37",
+            "violations": []
+        },
+        {
+            "path": "/POWER_CONN_OUT/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/2a5c3dbe-0d5f-4585-982a-21b34a9f1cbf",
+            "violations": []
+        },
+        {
+            "path": "/POWER_IN_CONN/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/e992d219-4a1f-4323-96a2-9f900f6a567a",
+            "violations": []
+        },
+        {
+            "path": "/STlink-BMprobe/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/ca521c07-8632-49b5-959e-09010f8d1f55",
+            "violations": [
+                {
+                    "description": "Both STLINK.RX and UART_FLIP_TX are attached to the same items; STLINK.RX will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'STLINK.RX'",
+                            "pos": {
+                                "x": 243.84,
+                                "y": 52.07
+                            },
+                            "uuid": "9403349e-c8bb-4c69-abb7-c4258e29d8cb"
+                        },
+                        {
+                            "description": "Label 'UART_FLIP_TX'",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 40.64
+                            },
+                            "uuid": "6a912824-692d-433d-b507-c97baa14ec1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Both STLINK.TX and UART_FLIP_RX are attached to the same items; STLINK.TX will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'STLINK.TX'",
+                            "pos": {
+                                "x": 243.84,
+                                "y": 40.64
+                            },
+                            "uuid": "af071232-8d6f-4c89-847e-f4e16341eee4"
+                        },
+                        {
+                            "description": "Label 'UART_FLIP_RX'",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 52.07
+                            },
+                            "uuid": "6719dd2e-75d6-4b2a-beab-fb653ba46bd3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "comment": "fuck we ball",
+                    "description": "Conflict problem between pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol Q700 Pin 3 [C, Open collector, Line]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 86.36
+                            },
+                            "uuid": "414c5dec-f9f3-4822-95c9-ba064f8a279c"
+                        },
+                        {
+                            "description": "Symbol U15 Pin 2 [VO, Power output, Line]",
+                            "pos": {
+                                "x": 261.62,
+                                "y": 81.28
+                            },
+                            "uuid": "f8da8ac5-ce83-4170-905e-8a9569b507ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/USB HUB/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/6d97a548-c5fd-464f-b259-1eef25670dc7",
+            "violations": []
+        },
+        {
+            "path": "/USB switch/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/ec0f1218-5437-44fc-b2cc-e238358ce133",
+            "violations": [
+                {
+                    "comment": "",
+                    "description": "Input pin not driven by any Output pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U801 Pin 5 [HSD1+, Input, Line]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 99.06
+                            },
+                            "uuid": "bc365e94-f2aa-46f8-9f77-fa908eeafd50"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "comment": "ok",
+                    "description": "Input pin not driven by any Output pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U801 Pin 4 [HSD1-, Input, Line]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 101.6
+                            },
+                            "uuid": "c6cab815-e361-4dd4-8042-7af4b848ff7f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/USBC_CONN/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/6293ce90-9b00-41f8-95cd-8a2592163f0a",
+            "violations": [
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR018 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 163.83,
+                                "y": 71.12
+                            },
+                            "uuid": "b5feef3f-0978-425b-a929-592b6723b855"
+                        },
+                        {
+                            "description": "Label 'VBUS'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 73.66
+                            },
+                            "uuid": "c9960f2f-f54e-48aa-ab98-ad0923c2a750"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/VRM/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/86aabed7-d22c-4284-aa19-8f20b4664afb",
+            "violations": []
+        },
+        {
+            "path": "/I2C_Flash/",
+            "uuid_path": "/712cea22-140d-4c92-923f-f4998caf3ecd/c085740e-6122-4df8-b6d1-901cece69bb5",
+            "violations": [
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 8 [VCC, Unspecified, Line]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 93.98
+                            },
+                            "uuid": "1f894793-c3cf-4b17-834f-0646b8b35598"
+                        },
+                        {
+                            "description": "Symbol R30 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 165.1,
+                                "y": 83.82
+                            },
+                            "uuid": "fd2719a8-bd03-43cb-9941-12627cc1a750"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 7 [WP, Unspecified, Line]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 96.52
+                            },
+                            "uuid": "48418b58-c82f-41fa-8c31-eea7eb47d695"
+                        },
+                        {
+                            "description": "Symbol R26 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 99.06
+                            },
+                            "uuid": "34cc685a-15a6-469f-b443-b74e4c470235"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 6 [SCL, Unspecified, Line]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 99.06
+                            },
+                            "uuid": "8634e673-c487-4830-9945-3e798c9d22a4"
+                        },
+                        {
+                            "description": "Symbol U1 Pin 29 [PB10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 323.85,
+                                "y": 195.58
+                            },
+                            "uuid": "b7d9a002-936a-47c1-bebb-9596d99f6075"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 5 [SDA, Unspecified, Line]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 101.6
+                            },
+                            "uuid": "a34337ac-3a02-454f-bfb9-db7849c4a436"
+                        },
+                        {
+                            "description": "Symbol U1 Pin 30 [PB11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 323.85,
+                                "y": 198.12
+                            },
+                            "uuid": "c591ed7b-2aae-4650-8f6a-dc31eb80f5ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 1 [A0, Unspecified, Line]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 93.98
+                            },
+                            "uuid": "1d45bc70-6147-4488-b3ed-5739efe0311f"
+                        },
+                        {
+                            "description": "Symbol R28 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 180.34,
+                                "y": 91.44
+                            },
+                            "uuid": "15045ac2-db6e-4f8e-a4b0-16f41f5ad12f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 2 [A1, Unspecified, Line]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 96.52
+                            },
+                            "uuid": "6dc6cc13-4fe3-47e2-855b-ac7cf266ce89"
+                        },
+                        {
+                            "description": "Symbol R24 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 101.6
+                            },
+                            "uuid": "063e2b67-d61f-4d9c-9bad-38c86592aa9d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 3 [A2, Unspecified, Line]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 99.06
+                            },
+                            "uuid": "5f6b0e6e-93db-4415-9be1-3efed0d07d48"
+                        },
+                        {
+                            "description": "Symbol R25 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 165.1,
+                                "y": 101.6
+                            },
+                            "uuid": "7ff844ea-a929-48a8-a83a-321267834ebb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 4 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 101.6
+                            },
+                            "uuid": "a0774faf-a4bd-47ab-80b9-88c21b62f630"
+                        },
+                        {
+                            "description": "Symbol #PWR040 Pin 1 [~, Power input, Line]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 109.22
+                            },
+                            "uuid": "9eca9b33-0785-469d-8960-4d7db2e42a31"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Both A0 and I2C_Memory_addr are attached to the same items; A0 will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'A0'",
+                            "pos": {
+                                "x": 156.21,
+                                "y": 93.98
+                            },
+                            "uuid": "6433e7af-1ecf-4257-ab43-e4830ac95845"
+                        },
+                        {
+                            "description": "Hierarchical Label 'I2C_Memory_addr'",
+                            "pos": {
+                                "x": 187.96,
+                                "y": 93.98
+                            },
+                            "uuid": "14cf5137-5ee7-4188-bff0-368bf56c2a7c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                }
+            ]
+        }
+    ],
+    "source": "MMS3.kicad_sch"
+}

@@ -1,0 +1,1345 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-11T03:57:55",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "key": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "key": "silk_edge_clearance"
+        },
+        {
+            "description": "Text height out of range",
+            "key": "text_height"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint doesn't match copy in library",
+            "key": "lib_footprint_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 161.8,
+                        "y": 111.3
+                    },
+                    "uuid": "f2e0ad85-1182-4212-be76-ddc6d1b7f537"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 108.6
+                    },
+                    "uuid": "7f752300-b8b1-4d80-a14a-3891c852d9b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 112.4
+                    },
+                    "uuid": "efd5f4cd-ef02-416c-b9cf-f571ff80901d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 108.3
+                    },
+                    "uuid": "70a9fc3f-a3be-4914-9831-950f0bc6f63e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint LED1",
+                    "pos": {
+                        "x": 189.547459,
+                        "y": 127.0
+                    },
+                    "uuid": "7fa4acf1-3118-47a6-9133-b18ffd30695f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 175.6,
+                        "y": 95.8
+                    },
+                    "uuid": "5877243b-debc-49c7-81a6-a8510a0f09c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP7",
+                    "pos": {
+                        "x": 160.6,
+                        "y": 109.4
+                    },
+                    "uuid": "a02d769a-3813-4e22-a0fe-ab6d59ee0771"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP8",
+                    "pos": {
+                        "x": 184.0,
+                        "y": 89.75
+                    },
+                    "uuid": "71e3723c-ec95-4fbc-87d5-7cfd811e95dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP9",
+                    "pos": {
+                        "x": 193.8,
+                        "y": 103.2
+                    },
+                    "uuid": "8af0bb87-1982-4433-b66e-2a51d2b6b621"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP10",
+                    "pos": {
+                        "x": 193.8,
+                        "y": 107.6
+                    },
+                    "uuid": "56160626-a20c-4be4-8876-c73b0863156d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP11",
+                    "pos": {
+                        "x": 189.4,
+                        "y": 109.6
+                    },
+                    "uuid": "036b033d-3912-484d-b450-f4fca78c279c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP12",
+                    "pos": {
+                        "x": 189.8,
+                        "y": 103.2
+                    },
+                    "uuid": "1ee0c3de-b9c0-4972-8b57-467239f03b58"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP13",
+                    "pos": {
+                        "x": 187.6,
+                        "y": 102.2
+                    },
+                    "uuid": "d279b464-1726-4d99-969b-d2b2c326b004"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP14",
+                    "pos": {
+                        "x": 189.4,
+                        "y": 100.6
+                    },
+                    "uuid": "5302acd8-3459-4d53-ac95-7a6d6ae35e31"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP16",
+                    "pos": {
+                        "x": 103.4,
+                        "y": 113.5
+                    },
+                    "uuid": "0365214f-c59a-4795-99a0-3399dc02ef55"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP17",
+                    "pos": {
+                        "x": 110.2,
+                        "y": 110.8
+                    },
+                    "uuid": "b9556d47-b28f-443a-b712-0d703baebd91"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP18",
+                    "pos": {
+                        "x": 108.4,
+                        "y": 109.4
+                    },
+                    "uuid": "5360ee41-38df-404e-bbbf-a73c91ee9d60"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP19",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 109.0
+                    },
+                    "uuid": "2d4757c4-8e88-4aa4-b9d8-722c8a8cf68d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP20",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 111.2
+                    },
+                    "uuid": "231dae2b-5baa-4506-a0d3-67b2bff338d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 118.201424,
+                        "y": 98.251523
+                    },
+                    "uuid": "345cbea5-c3f0-4543-b6fe-602e4425e423"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "MMS3.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.6,
+                        "y": 108.5
+                    },
+                    "uuid": "08f04936-3597-4b4b-b520-d66be8502dd3"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.4,
+                        "y": 113.3
+                    },
+                    "uuid": "0a98cadc-350c-4be4-badc-9f6eb3cdd15a"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.15,
+                        "y": 114.05
+                    },
+                    "uuid": "0c02f46d-02b1-4e9b-956f-28cca89ecdae"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.15,
+                        "y": 113.3
+                    },
+                    "uuid": "132ba1a9-4fba-406d-a1fb-e3531a4a6775"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 114.05
+                    },
+                    "uuid": "1c27b408-b1e8-4518-8ef2-ae842cba3163"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.65,
+                        "y": 114.05
+                    },
+                    "uuid": "21dca017-40a7-406b-b7c2-4194e19e0d6f"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.65,
+                        "y": 114.8
+                    },
+                    "uuid": "2384a93b-b907-4509-a649-a9a173925d38"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.15,
+                        "y": 114.05
+                    },
+                    "uuid": "2a00e352-47d1-4c04-a47e-bd0008f23702"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.9,
+                        "y": 113.3
+                    },
+                    "uuid": "2a907281-b60a-4bf4-8d66-c9162bb5a7ac"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.6,
+                        "y": 106.25
+                    },
+                    "uuid": "2b8b3d80-38c6-4a13-8069-9a44cdbde2b5"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.8,
+                        "y": 107.0
+                    },
+                    "uuid": "3ddff107-c089-4085-9554-43b607f2e2d3"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 113.3
+                    },
+                    "uuid": "445ceced-77fd-469a-84f7-21e173ca50af"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.65,
+                        "y": 113.3
+                    },
+                    "uuid": "540b66ea-2469-4e93-b22f-bfbf2868a1a5"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.15,
+                        "y": 114.8
+                    },
+                    "uuid": "542ac1a5-761d-46f8-9cda-16975a8dde4c"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.6,
+                        "y": 107.75
+                    },
+                    "uuid": "5b1c010c-d449-4dfe-8d3b-37e85f28dbdf"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.15,
+                        "y": 114.8
+                    },
+                    "uuid": "5bdf8c62-ac64-4957-b5b1-f004342a01b0"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.8,
+                        "y": 107.75
+                    },
+                    "uuid": "8cabd79e-877b-45e6-ba57-59971855c17b"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.6,
+                        "y": 107.0
+                    },
+                    "uuid": "9101fd7c-dfc5-4bdb-aa1e-97309437fc8f"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.4,
+                        "y": 114.8
+                    },
+                    "uuid": "92fefa74-1e39-4899-b4bb-6abfe09ff058"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.9,
+                        "y": 114.05
+                    },
+                    "uuid": "9e1a4adf-61f3-4dda-a839-10bd7b5f2cd5"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.8,
+                        "y": 106.25
+                    },
+                    "uuid": "b55d2464-caa3-4711-94f8-2e24149e4877"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 114.8
+                    },
+                    "uuid": "bf4080d5-7f52-45cd-b32d-07ad4f520b0a"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.15,
+                        "y": 113.3
+                    },
+                    "uuid": "c254c066-916a-46e8-bc70-36851ce2b2bd"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.8,
+                        "y": 108.5
+                    },
+                    "uuid": "c544892c-3667-4c44-b887-5cea7a93249f"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.4,
+                        "y": 114.05
+                    },
+                    "uuid": "cdb5823d-e752-4170-9f82-d370679a5eb6"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [BRD_VIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.9,
+                        "y": 114.8
+                    },
+                    "uuid": "fe1ca746-5404-4196-a44e-f03a70b104c3"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(U2-RT/CLK)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.2,
+                        "y": 111.41
+                    },
+                    "uuid": "6dc2bf2a-292d-4482-8a83-8ea412343a0c"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)",
+            "items": [
+                {
+                    "description": "Pad A12 [GND] of J800 on F.Cu",
+                    "pos": {
+                        "x": 184.9864,
+                        "y": 125.72
+                    },
+                    "uuid": "707e0b99-057f-4be5-8c7e-99ae9e1e9a66"
+                },
+                {
+                    "description": "NPTH pad of J800",
+                    "pos": {
+                        "x": 184.6764,
+                        "y": 126.795
+                    },
+                    "uuid": "27174e69-d3ba-48d0-8a0d-3aa99373cd22"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)",
+            "items": [
+                {
+                    "description": "Pad B1 [GND] of J800 on F.Cu",
+                    "pos": {
+                        "x": 184.9864,
+                        "y": 125.72
+                    },
+                    "uuid": "e3512c5e-dfc9-4082-9920-d015b1595d45"
+                },
+                {
+                    "description": "NPTH pad of J800",
+                    "pos": {
+                        "x": 184.6764,
+                        "y": 126.795
+                    },
+                    "uuid": "27174e69-d3ba-48d0-8a0d-3aa99373cd22"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)",
+            "items": [
+                {
+                    "description": "Pad A1 [GND] of J800 on F.Cu",
+                    "pos": {
+                        "x": 178.5864,
+                        "y": 125.72
+                    },
+                    "uuid": "e7093669-858a-4c52-be6d-23eefa116e49"
+                },
+                {
+                    "description": "NPTH pad of J800",
+                    "pos": {
+                        "x": 178.8964,
+                        "y": 126.795
+                    },
+                    "uuid": "feec0f15-0947-4cf8-a57b-195780d1c45c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)",
+            "items": [
+                {
+                    "description": "Pad B12 [GND] of J800 on F.Cu",
+                    "pos": {
+                        "x": 178.5864,
+                        "y": 125.72
+                    },
+                    "uuid": "39844a3b-7aad-4dd6-b6a8-6a6fc4c589ca"
+                },
+                {
+                    "description": "NPTH pad of J800",
+                    "pos": {
+                        "x": 178.8964,
+                        "y": 126.795
+                    },
+                    "uuid": "feec0f15-0947-4cf8-a57b-195780d1c45c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint SW5",
+                    "pos": {
+                        "x": 188.57,
+                        "y": 92.4175
+                    },
+                    "uuid": "c7e04002-5c4f-4c18-99ca-bc52c9e88d94"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "The footprint library 'Slide-SW' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint SW4",
+                    "pos": {
+                        "x": 194.529479,
+                        "y": 115.702248
+                    },
+                    "uuid": "19bb5d88-25b6-4f98-80f9-72018e9d2adb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The footprint library 'FixLed307' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint LED1",
+                    "pos": {
+                        "x": 189.547459,
+                        "y": 127.0
+                    },
+                    "uuid": "7fa4acf1-3118-47a6-9133-b18ffd30695f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The footprint library 'Tact-sw' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint SW5",
+                    "pos": {
+                        "x": 188.57,
+                        "y": 92.4175
+                    },
+                    "uuid": "c7e04002-5c4f-4c18-99ca-bc52c9e88d94"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The footprint library 'Tact-sw' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 181.7825,
+                        "y": 120.67
+                    },
+                    "uuid": "d2919c1f-3d08-4398-890b-d57b3e322457"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "comment": "",
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint SW5",
+                    "pos": {
+                        "x": 188.57,
+                        "y": 92.4175
+                    },
+                    "uuid": "c7e04002-5c4f-4c18-99ca-bc52c9e88d94"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "comment": "",
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 181.7825,
+                        "y": 120.67
+                    },
+                    "uuid": "d2919c1f-3d08-4398-890b-d57b3e322457"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "comment": "",
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 181.7825,
+                        "y": 120.67
+                    },
+                    "uuid": "d2919c1f-3d08-4398-890b-d57b3e322457"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 117.85
+                    },
+                    "uuid": "02b3ab3d-910e-4ee9-8465-4c4d589998ec"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 124.66
+                    },
+                    "uuid": "eef302f7-c403-4e62-868b-946680a243fb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 117.7
+                    },
+                    "uuid": "27935515-2a8d-421d-8e8f-bfb2783a2877"
+                },
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 171.4464,
+                        "y": 124.66
+                    },
+                    "uuid": "c4798e40-91d9-4d0a-a369-8b30f9b3a873"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 117.7
+                    },
+                    "uuid": "27935515-2a8d-421d-8e8f-bfb2783a2877"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 124.66
+                    },
+                    "uuid": "eef302f7-c403-4e62-868b-946680a243fb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint J800",
+                    "pos": {
+                        "x": 181.7864,
+                        "y": 129.4
+                    },
+                    "uuid": "463ee4f8-214f-40ea-bdb6-d29b170a4d45"
+                },
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 171.4464,
+                        "y": 124.66
+                    },
+                    "uuid": "c4798e40-91d9-4d0a-a369-8b30f9b3a873"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 129.1
+                    },
+                    "uuid": "8b4e59ed-37f5-43ee-ac31-9d45f8dfc990"
+                },
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 171.4464,
+                        "y": 124.66
+                    },
+                    "uuid": "c4798e40-91d9-4d0a-a369-8b30f9b3a873"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 129.1
+                    },
+                    "uuid": "8b4e59ed-37f5-43ee-ac31-9d45f8dfc990"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 124.66
+                    },
+                    "uuid": "eef302f7-c403-4e62-868b-946680a243fb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 121.6
+                    },
+                    "uuid": "92c474a1-4b44-4ce9-a7da-89f42d007cfb"
+                },
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 171.4464,
+                        "y": 124.66
+                    },
+                    "uuid": "c4798e40-91d9-4d0a-a369-8b30f9b3a873"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 121.6
+                    },
+                    "uuid": "92c474a1-4b44-4ce9-a7da-89f42d007cfb"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 124.66
+                    },
+                    "uuid": "eef302f7-c403-4e62-868b-946680a243fb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 171.4464,
+                        "y": 124.66
+                    },
+                    "uuid": "c4798e40-91d9-4d0a-a369-8b30f9b3a873"
+                },
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 119.6
+                    },
+                    "uuid": "ebe9955c-31f2-4647-969d-b5350d653835"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 171.4464,
+                        "y": 124.66
+                    },
+                    "uuid": "c4798e40-91d9-4d0a-a369-8b30f9b3a873"
+                },
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 127.2
+                    },
+                    "uuid": "ec70db35-c462-49ff-ad6a-7bcc7976b990"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 171.4464,
+                        "y": 124.66
+                    },
+                    "uuid": "c4798e40-91d9-4d0a-a369-8b30f9b3a873"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 124.66
+                    },
+                    "uuid": "eef302f7-c403-4e62-868b-946680a243fb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 119.6
+                    },
+                    "uuid": "ebe9955c-31f2-4647-969d-b5350d653835"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 124.66
+                    },
+                    "uuid": "eef302f7-c403-4e62-868b-946680a243fb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 127.2
+                    },
+                    "uuid": "ec70db35-c462-49ff-ad6a-7bcc7976b990"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 124.66
+                    },
+                    "uuid": "eef302f7-c403-4e62-868b-946680a243fb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text 'arthorh.github.io/ChainBus' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.8,
+                        "y": 97.739177
+                    },
+                    "uuid": "c6f03ee7-8a78-4b8d-b8b1-9df1d2291aca"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text 'connector powered by' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.955312,
+                        "y": 96.634791
+                    },
+                    "uuid": "f10a4192-0da2-4da1-906b-f57795fe5513"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        }
+    ]
+}

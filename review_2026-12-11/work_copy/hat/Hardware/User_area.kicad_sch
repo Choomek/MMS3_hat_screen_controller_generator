@@ -1,0 +1,1230 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "21a7f7c1-9c6f-4b5e-bb90-65b4bb44c3a4")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 80.01 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54655bf1-1003-45dd-9b10-554a7a149946")
+	)
+	(junction
+		(at 182.88 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e7dd352-bccd-4d35-9a6f-0ea19ae3f12d")
+	)
+	(bus
+		(pts
+			(xy 80.01 72.39) (xy 106.68 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b4c935c-996e-4f6e-b90f-e1032fba27a5")
+	)
+	(bus
+		(pts
+			(xy 101.6 40.64) (xy 106.68 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e28318d-7c5f-4bf8-a2c3-bdf40ff4862c")
+	)
+	(bus
+		(pts
+			(xy 149.86 97.79) (xy 158.75 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28fddf01-37fd-48dc-bda3-56d20dce232d")
+	)
+	(wire
+		(pts
+			(xy 149.86 71.12) (xy 158.75 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a9a2612-381a-46ac-a1f4-60fd1f2dd13f")
+	)
+	(bus
+		(pts
+			(xy 198.12 100.33) (xy 207.01 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39322590-b0b9-4de4-b4c1-3e7bfae01e90")
+	)
+	(wire
+		(pts
+			(xy 97.79 140.97) (xy 106.68 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "585e82dd-4cd3-4ec0-89b2-117afcce91e9")
+	)
+	(bus
+		(pts
+			(xy 149.86 105.41) (xy 158.75 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "695c996e-d4ee-4a50-9030-66d5dff29838")
+	)
+	(bus
+		(pts
+			(xy 80.01 72.39) (xy 80.01 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d80dc0a-5c7f-4313-a858-12e8966416c3")
+	)
+	(bus
+		(pts
+			(xy 149.86 66.04) (xy 158.75 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8620b378-fc90-451d-b49c-6a22a2726436")
+	)
+	(bus
+		(pts
+			(xy 207.01 66.04) (xy 217.17 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89741535-1202-4986-94db-ed0533ef31c3")
+	)
+	(bus
+		(pts
+			(xy 182.88 44.45) (xy 217.17 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9172d92f-f254-4fd7-ac75-153ff588d165")
+	)
+	(wire
+		(pts
+			(xy 97.79 146.05) (xy 106.68 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919ec3be-2b87-4fd3-8a14-cf66312bb3e4")
+	)
+	(wire
+		(pts
+			(xy 227.33 129.54) (xy 223.52 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96e68b3b-9787-4667-8294-45b85bfe8c64")
+	)
+	(wire
+		(pts
+			(xy 100.33 88.9) (xy 106.68 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2b0b08a-35ef-4d1c-b8ec-af71b2dcc243")
+	)
+	(bus
+		(pts
+			(xy 101.6 38.1) (xy 106.68 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3088890-127c-465e-bfa2-c2061832c95a")
+	)
+	(bus
+		(pts
+			(xy 97.79 121.92) (xy 106.68 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4c5582a-9452-4f38-9ab7-2e5157083021")
+	)
+	(wire
+		(pts
+			(xy 158.75 137.16) (xy 149.86 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4e077bf-43bc-4500-a1f5-0e844fbb2596")
+	)
+	(wire
+		(pts
+			(xy 158.75 139.7) (xy 149.86 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac91b3f2-76c0-4fbc-8d95-551547dd1a2d")
+	)
+	(wire
+		(pts
+			(xy 100.33 54.61) (xy 106.68 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6717c3-b33d-4672-81e0-a18ed3d7ad42")
+	)
+	(bus
+		(pts
+			(xy 149.86 44.45) (xy 182.88 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf82fc2e-154a-42d1-8029-18e3ee0b4c9b")
+	)
+	(wire
+		(pts
+			(xy 97.79 143.51) (xy 106.68 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1e687c6-9027-478c-b3d8-beca71c98d56")
+	)
+	(bus
+		(pts
+			(xy 80.01 64.77) (xy 80.01 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43ba3a9-9605-498b-8349-a5963d1d10ab")
+	)
+	(wire
+		(pts
+			(xy 207.01 71.12) (xy 217.17 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c445bbdf-a923-4ef3-9948-b3ba6e8ad233")
+	)
+	(bus
+		(pts
+			(xy 158.75 142.24) (xy 149.86 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d036d132-e0db-48c9-8cae-91b1cc18d95a")
+	)
+	(bus
+		(pts
+			(xy 182.88 58.42) (xy 182.88 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcf26947-02ce-44ef-b7cd-adb64f0eca89")
+	)
+	(hierarchical_label "VIN_BRD"
+		(shape output)
+		(at 227.33 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "62e58561-1c08-42d6-8009-97bac5cb1b76")
+	)
+	(hierarchical_label "Chainbus{SPI}"
+		(shape bidirectional)
+		(at 101.6 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7c589cb-e620-49b7-83c9-8beaa75eff0b")
+	)
+	(hierarchical_label "Chainbus{I2C}"
+		(shape bidirectional)
+		(at 101.6 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aefbcc89-6fec-4ad2-afed-3efa58cd2f8f")
+	)
+	(sheet
+		(at 158.75 91.44)
+		(size 39.37 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "05f57a92-2049-4c3f-9dac-591c22fb364f")
+		(property "Sheetname" "Programmer"
+			(at 158.75 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "programmer.kicad_sch"
+			(at 158.75 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "STLINK{UART}" input
+			(at 158.75 105.41 180)
+			(uuid "d154acd1-ab08-49ee-9e7c-b98c7b4247b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWD{SWD}" output
+			(at 158.75 97.79 180)
+			(uuid "f9529b98-cea0-4487-b156-db17e5926cf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOOT{USB}" input
+			(at 198.12 100.33 0)
+			(uuid "a99e9f78-9cc2-47f5-b04a-35a74195fea8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 217.17 31.75)
+		(size 21.59 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2e503cc4-fc10-4ecf-b8b6-573da85f5e42")
+		(property "Sheetname" "HDMI Connector"
+			(at 217.17 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HDMIConnector.kicad_sch"
+			(at 217.17 80.5946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HDMI_SUPPLY" input
+			(at 217.17 71.12 180)
+			(uuid "2273f15d-7aa8-441c-a696-96535faa7048")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI_COMP{I2C}" input
+			(at 217.17 66.04 180)
+			(uuid "f6d2b32b-7432-4598-9807-96788ee23dbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSTX{HDMI}" input
+			(at 217.17 44.45 180)
+			(uuid "3de08d21-0e5a-459c-a125-cfbc2f8c3447")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 158.75 58.42)
+		(size 48.26 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "75fb7ec1-87f7-4972-b0a6-ae1ebf095a27")
+		(property "Sheetname" "MCU-HDMI Companion"
+			(at 158.75 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcuHDMICompanion.kicad_sch"
+			(at 158.75 79.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HDMI_CT_HPD" input
+			(at 158.75 71.12 180)
+			(uuid "7882a2e2-ebe8-43c5-9269-fef8f7b3fe9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI_SUPPLY" input
+			(at 207.01 71.12 0)
+			(uuid "596d9ac5-1ce9-466f-b16b-38518e970847")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI_COMP{I2C}" input
+			(at 207.01 66.04 0)
+			(uuid "dc7b03aa-aa37-47bc-a0bf-b30326e1fee5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSTX{HDMI}" input
+			(at 182.88 58.42 90)
+			(uuid "30225b42-51e4-4d3b-8e03-8364e9c5b0c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_COMP{I2C}" input
+			(at 158.75 66.04 180)
+			(uuid "271f923b-e844-45ed-bf97-e24db7f5894d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 137.16)
+		(size 26.67 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8352c3c1-1eba-42e6-a163-48e26b352637")
+		(property "Sheetname" "Screen watchdog"
+			(at 71.12 136.4484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "screenWatchdog.kicad_sch"
+			(at 71.12 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RESET" input
+			(at 97.79 146.05 0)
+			(uuid "2ba4e974-0d5b-4033-acb2-543d4476d246")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WD_DONE" input
+			(at 97.79 140.97 0)
+			(uuid "707f1d33-6ba8-4a36-8eb1-2ea902d234fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WD_WAKE" input
+			(at 97.79 143.51 0)
+			(uuid "a971252d-058c-4cde-996d-73d9ae84f1dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 158.75 125.73)
+		(size 39.37 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8aa30a76-c76e-409e-ad10-5dab99fc63ad")
+		(property "Sheetname" "Touch screen input"
+			(at 158.75 125.0184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "touchScreenInput.kicad_sch"
+			(at 158.75 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 158.75 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "TOUCH{SPI}" input
+			(at 158.75 142.24 180)
+			(uuid "99f4bbe4-a4c8-4364-8e10-d44aabdcb10a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TOUCH_CS" input
+			(at 158.75 139.7 180)
+			(uuid "33dab121-c881-4133-8004-e56de5c7b2e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TOUCH_IRQ" input
+			(at 158.75 137.16 180)
+			(uuid "ee4b4ad2-3097-4709-8fd4-a92cf0225c3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 31.75)
+		(size 43.18 128.27)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "961fbeba-ef9d-4149-8c9a-b7abe9808e50")
+		(property "Sheetname" "MCU"
+			(at 106.68 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 106.68 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Chainbus{I2C}" bidirectional
+			(at 106.68 40.64 180)
+			(uuid "555a5d37-a899-49dc-a2af-322fc10c4d40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Chainbus{SPI}" bidirectional
+			(at 106.68 38.1 180)
+			(uuid "10f6bf35-449c-44f3-ae35-f1ba645694ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI_CT_HPD" input
+			(at 149.86 71.12 0)
+			(uuid "d6d0a878-d329-4644-b4db-91a3a5d41af6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WD_DONE" input
+			(at 106.68 140.97 180)
+			(uuid "072ebc5a-c07f-42dc-a7e1-0826d24c1c1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WD_WAKE" input
+			(at 106.68 143.51 180)
+			(uuid "de2ed4e4-0aab-4eab-8e3a-3b554539986e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RESET" input
+			(at 106.68 146.05 180)
+			(uuid "3fe6dd2d-b02f-44fa-83d0-df9a26554323")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSTX{HDMI}" input
+			(at 149.86 44.45 0)
+			(uuid "43ab4658-20f5-4f88-bada-68ea4b3e3e51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_COMP{I2C}" input
+			(at 149.86 66.04 0)
+			(uuid "0b8605c6-3d33-47cd-832b-539a681647fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_QSPI{QSPI}" input
+			(at 106.68 72.39 180)
+			(uuid "d2e9a87f-86ad-4dac-8ce5-afcbaa86b137")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PROG_SWD{SWD}" input
+			(at 149.86 97.79 0)
+			(uuid "600108df-fba4-448f-8c93-99d35376b7ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QSPI_CS_SRAM" input
+			(at 106.68 88.9 180)
+			(uuid "f1650fdf-281f-4a80-a320-49427a6eedcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TOUCH{SPI}" input
+			(at 149.86 142.24 0)
+			(uuid "9c73dc38-3c94-4e70-9297-39cb754c14b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QSPI_CS_FLASH" input
+			(at 106.68 54.61 180)
+			(uuid "18ca7278-9095-415f-a063-1c056fb23dc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STLINK{UART}" input
+			(at 149.86 105.41 0)
+			(uuid "59618a58-1d2b-41d6-9059-8e57b372695a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HMI{USB}" input
+			(at 106.68 121.92 180)
+			(uuid "cd06ae67-b886-47a9-9a6d-831d3e994ce3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TOUCH_CS" input
+			(at 149.86 139.7 0)
+			(uuid "2edb913c-c2c2-4d88-aa1a-b912c7c042fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TOUCH_IRQ" input
+			(at 149.86 137.16 0)
+			(uuid "b14ea88c-2ec1-439a-a27f-b1821cdc5308")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 204.47 125.73)
+		(size 19.05 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "abbb8bb8-5847-43ae-bd4b-06b4c487d6bc")
+		(property "Sheetname" "VRM"
+			(at 204.47 125.0184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VRM.kicad_sch"
+			(at 204.47 144.0946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VIN_BRD" input
+			(at 223.52 129.54 0)
+			(uuid "501bdcde-3582-4431-a1e0-354d731df0bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 111.76)
+		(size 26.67 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ba107e05-01d2-4cf1-9498-dab424f8c661")
+		(property "Sheetname" "HMI USB"
+			(at 71.12 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HMIUSB.kicad_sch"
+			(at 71.12 131.3946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HMI{USB}" input
+			(at 97.79 121.92 0)
+			(uuid "aa1c5213-0cbc-49f9-a0f7-4ffea80896e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 78.74)
+		(size 39.37 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bfcbd462-7c21-481e-9e66-92c88e9f4c2a")
+		(property "Sheetname" "SRAM Memory"
+			(at 60.96 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SRAMMemory.kicad_sch"
+			(at 60.96 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MCU_QSPI{QSPI}" input
+			(at 80.01 78.74 90)
+			(uuid "3c20becd-5c20-4fb1-b42b-525c5ece7b4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QSPI_CS_SRAM" input
+			(at 100.33 88.9 0)
+			(uuid "8c086cb2-3d5f-446a-8693-cc6b0155ddbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 207.01 91.44)
+		(size 21.59 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c70d545d-8d55-456b-8de4-b8606c2030f1")
+		(property "Sheetname" "BOOT USB"
+			(at 207.01 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BOOTUSB.kicad_sch"
+			(at 207.01 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BOOT{USB}" input
+			(at 207.01 100.33 180)
+			(uuid "57585061-8bff-404a-8110-aae94ff51415")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 44.45)
+		(size 39.37 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e9d1c08e-4151-4091-b1ed-dfd067672452")
+		(property "Sheetname" "FLASH Memory"
+			(at 60.96 43.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FLASHMemory.kicad_sch"
+			(at 60.96 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MCU_QSPI{QSPI}" input
+			(at 80.01 64.77 270)
+			(uuid "f31c1af9-544b-4daa-84f8-d84916992504")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "QSPI_CS_FLASH" input
+			(at 100.33 54.61 0)
+			(uuid "49f45334-ac40-4187-91cf-d43c39918fa5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MMS3_hat_templates"
+				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb"
+					(page "10")
+				)
+			)
+		)
+	)
+)
