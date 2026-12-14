@@ -2066,7 +2066,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b20dc3e1-7c80-4fe5-94c8-fbaef3a03375")
 		(property "Reference" "R1102"
 			(at 175.26 69.596 90)

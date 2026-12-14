@@ -6713,12 +6713,6 @@
 		(uuid "173a9758-5d96-42e8-a549-8248bb2c250b")
 	)
 	(junction
-		(at 153.67 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "18aa1294-3af4-46f3-b856-e14a1031cc61")
-	)
-	(junction
 		(at 96.52 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6795,12 +6789,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a749a16f-6109-400d-824f-13afc6822e05")
-	)
-	(junction
-		(at 153.67 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b07e782d-91c0-4016-a5b8-730f702a0639")
 	)
 	(junction
 		(at 80.01 50.8)
@@ -7507,16 +7495,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 87.63) (xy 153.67 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48d5d545-d47d-4c7c-ab49-a74332b7b9bf")
-	)
-	(wire
-		(pts
 			(xy 53.34 64.77) (xy 58.42 64.77)
 		)
 		(stroke
@@ -8177,7 +8155,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 87.63) (xy 154.94 87.63)
+			(xy 135.89 87.63) (xy 154.94 87.63)
 		)
 		(stroke
 			(width 0)
@@ -8367,7 +8345,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 90.17) (xy 154.94 90.17)
+			(xy 135.89 90.17) (xy 154.94 90.17)
 		)
 		(stroke
 			(width 0)
@@ -8414,16 +8392,6 @@
 			(type default)
 		)
 		(uuid "e84906df-a6a6-4ae8-8b0c-15bcba45b140")
-	)
-	(wire
-		(pts
-			(xy 135.89 90.17) (xy 153.67 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea4eedb7-ce18-41b9-9447-db18fe14e70f")
 	)
 	(wire
 		(pts
@@ -8596,14 +8564,14 @@
 		(uuid "0d75212c-39ea-43c9-9f5b-82ca1b1fbd4d")
 	)
 	(label "BOOT.D-"
-		(at 142.24 90.17 0)
+		(at 142.24 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1167acc1-cd25-4fd3-bfe9-f4a1a1f4a430")
+		(uuid "1083e488-5cf1-43f6-bfd0-fef33c32dfc8")
 	)
 	(label "SWD.~{RST}"
 		(at 58.42 87.63 0)
@@ -8654,16 +8622,6 @@
 			(justify right bottom)
 		)
 		(uuid "4575277f-14cb-4ebc-84cc-e40de91cb44f")
-	)
-	(label "BOOT_D+"
-		(at 120.65 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d221e34-defa-42c7-91d7-fcd25638f051")
 	)
 	(label "BOOT.D+"
 		(at 247.65 119.38 180)
@@ -8735,6 +8693,16 @@
 		)
 		(uuid "90bc3655-5f78-42ec-a797-3c8c0b129193")
 	)
+	(label "BOOT_D+"
+		(at 120.65 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a40d5069-46e5-4aa5-8cfb-827b16e3a122")
+	)
 	(label "UART_FLIP_RX"
 		(at 134.62 67.31 180)
 		(effects
@@ -8754,16 +8722,6 @@
 			(justify right bottom)
 		)
 		(uuid "b424a72a-c3ba-4a42-93df-0fa5e939a986")
-	)
-	(label "BOOT.D+"
-		(at 142.24 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b567e950-0ee4-4414-9c14-809c2ed9fb56")
 	)
 	(label "STLINK-BOOT0"
 		(at 67.31 64.77 0)
@@ -8805,16 +8763,6 @@
 		)
 		(uuid "d25ba681-48c6-4133-9a96-07868abc3942")
 	)
-	(label "BOOT_D-"
-		(at 120.65 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "da1d5a4b-ebcc-4912-a4af-85e3e01a37c3")
-	)
 	(label "CLK"
 		(at 208.28 106.68 90)
 		(effects
@@ -8824,6 +8772,26 @@
 			(justify left bottom)
 		)
 		(uuid "dbcd2723-7563-4ba4-882c-7c5b54bf57d6")
+	)
+	(label "BOOT.D+"
+		(at 142.24 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc2ac72b-e47e-410f-80de-5e93ae4da74a")
+	)
+	(label "BOOT_D-"
+		(at 120.65 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de3d7da3-c157-4fd3-bf2d-878ed1e6add5")
 	)
 	(label "SWD.SWCLK"
 		(at 43.18 120.65 0)
@@ -11388,84 +11356,6 @@
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/05f57a92-2049-4c3f-9dac-591c22fb364f"
 					(reference "C1604")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 153.67 90.17 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3f4e2e15-6275-4b38-b307-87277081eb77")
-		(property "Reference" "TP1602"
-			(at 153.162 97.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 153.162 100.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 148.59 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 153.67 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a825536d-ad9a-42cb-8aa9-a8863d1992ef")
-		)
-		(instances
-			(project "MMS3_hat_templates"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/05f57a92-2049-4c3f-9dac-591c22fb364f"
-					(reference "TP1602")
 					(unit 1)
 				)
 			)
@@ -18457,85 +18347,6 @@
 			(project "MMS3_hat_templates"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/05f57a92-2049-4c3f-9dac-591c22fb364f"
 					(reference "#PWR01606")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 153.67 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e9b81e81-1185-4e3c-9535-6c4ce8765074")
-		(property "Reference" "TP1601"
-			(at 156.21 83.0579 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 156.21 85.5979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 158.75 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 153.67 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04081fdc-1fa9-48b4-8377-9362b136b15b")
-		)
-		(instances
-			(project "MMS3_hat_templates"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17/1d82da7f-4f6b-4f08-8609-80dacdfa2ceb/05f57a92-2049-4c3f-9dac-591c22fb364f"
-					(reference "TP1601")
 					(unit 1)
 				)
 			)
